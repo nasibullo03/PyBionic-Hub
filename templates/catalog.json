@@ -43,34 +43,34 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
         "en": "Media Downloader (YT & Reels)",
-        "ru": "Media Downloader (YouTube, Reels & Shorts)",
+        "ru": "Загрузчик Медиа (YouTube и Reels)",
         "tg": "Боргири медиа (YouTube ва Reels)",
         "uz": "Media yuklovchi (YouTube va Reels)",
         "tr": "Medya İndirici (YouTube & Reels)",
         "ar": "محمّل الوسائط Pro",
-        "az": "Загрузчик Медиа Pro",
-        "de": "Media Downloader Pro",
-        "es": "Media Downloader Pro",
+        "az": "Media Yükləyici (YouTube və Reels)",
+        "de": "Media Downloader (YouTube & Reels)",
+        "es": "Descargador Multimedia (YouTube y Reels)",
         "fa": "دانلودر رسانه Pro",
-        "fr": "Media Downloader Pro",
-        "hi": "Media Downloader Pro",
-        "id": "Media Downloader Pro",
-        "it": "Media Downloader Pro",
-        "ja": "Media Downloader Pro",
-        "kk": "Загрузчик Медиа Pro",
-        "ko": "Media Downloader Pro",
-        "ky": "Загрузчик Медиа Pro",
-        "pl": "Media Downloader Pro",
-        "pt": "Media Downloader Pro",
-        "th": "Media Downloader Pro",
-        "uk": "Загрузчик Медиа Pro",
-        "vi": "Media Downloader Pro",
-        "zh-cn": "Media Downloader Pro"
+        "fr": "Téléchargeur Média (YouTube & Reels)",
+        "hi": "मीडिया डाउनलोडर (YouTube और Reels)",
+        "id": "Pengunduh Media (YouTube & Reels)",
+        "it": "Media Downloader (YouTube & Reels)",
+        "ja": "メディアダウンローダー (YouTube / Reels)",
+        "kk": "Медиа Жүктеуші Pro",
+        "ko": "미디어 다운로더 (YouTube / Reels)",
+        "ky": "Медиа Жүктөгүч Pro",
+        "pl": "Pobieracz Mediów (YouTube & Reels)",
+        "pt": "Media Downloader (YouTube & Reels)",
+        "th": "ตัวดาวน์โหลดสื่อ (YouTube & Reels)",
+        "uk": "Завантажувач Медіа Pro",
+        "vi": "Trình Tải Media (YouTube & Reels)",
+        "zh-cn": "媒体下载器 (YouTube / Reels)"
       },
       "description": {
         "en": "Download videos, audio, and music from YouTube, Instagram Reels, TikTok, and direct URLs.",
@@ -79,28 +79,28 @@
         "uz": "YouTube, Instagram Reels va to'g'ridan-to'g'ri havolalardan video va musiqa yuklash.",
         "tr": "YouTube, Instagram Reels ve direkt bağlantılardan video ve müzik indirme.",
         "ar": "تنزيل الفيديو (360p/720p) وMP3 من يوتيوب وتيك توك وإنستغرام وساوندكلاود عبر تيليجرام أو الويب.",
-        "az": "Скачивание видео (360p/720p) и MP3 с YouTube, TikTok, Instagram Reels, VK и SoundCloud через Telegram или встроенный Web UI.",
-        "de": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "es": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
+        "az": "YouTube, Instagram Reels, TikTok və birbaşa linklərdən video (360p/720p) və MP3 audio yükləyin.",
+        "de": "Lade Videos (360p/720p) und MP3-Audio von YouTube, Instagram Reels, TikTok und direkten URLs.",
+        "es": "Descarga videos (360p/720p) y audio MP3 de YouTube, Instagram Reels, TikTok y enlaces directos.",
         "fa": "دانلود ویدیو و MP3 از یوتیوب، تیک‌تاک و اینستاگرام از طریق تلگرام یا پنل وب محلی.",
-        "fr": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "hi": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "id": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "it": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "ja": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "kk": "Скачивание видео (360p/720p) и MP3 с YouTube, TikTok, Instagram Reels, VK и SoundCloud через Telegram или встроенный Web UI.",
-        "ko": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "ky": "Скачивание видео (360p/720p) и MP3 с YouTube, TikTok, Instagram Reels, VK и SoundCloud через Telegram или встроенный Web UI.",
-        "pl": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "pt": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "th": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "uk": "Скачивание видео (360p/720p) и MP3 с YouTube, TikTok, Instagram Reels, VK и SoundCloud через Telegram или встроенный Web UI.",
-        "vi": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI.",
-        "zh-cn": "Download videos (360p/720p) and MP3 audio from YouTube, TikTok, Instagram Reels, VK & SoundCloud via Telegram or built-in Web UI."
+        "fr": "Téléchargez des vidéos (360p/720p) et MP3 depuis YouTube, Instagram Reels, TikTok et liens directs.",
+        "hi": "YouTube, Instagram Reels, TikTok और सीधे लिंक से वीडियो (360p/720p) और MP3 ऑडियो डाउनलोड करें।",
+        "id": "Unduh video (360p/720p) dan audio MP3 dari YouTube, Instagram Reels, TikTok, dan tautan langsung.",
+        "it": "Scarica video (360p/720p) e audio MP3 da YouTube, Instagram Reels, TikTok e link diretti.",
+        "ja": "YouTube、Instagram Reels、TikTok や直接 URL から動画（360p/720p）と MP3 音声をダウンロード。",
+        "kk": "YouTube, TikTok, Instagram Reels және тікелей сілтемелерден бейне мен MP3 аудио жүктеу.",
+        "ko": "YouTube, Instagram Reels, TikTok 및 직접 링크에서 동영상(360p/720p)과 MP3 오디오를 다운로드합니다.",
+        "ky": "YouTube, TikTok, Instagram Reels жана түз шилтемелерден видео жана MP3 аудио жүктөө.",
+        "pl": "Pobieraj wideo (360p/720p) oraz audio MP3 z YouTube, Instagram Reels, TikToka i bezpośrednich linków.",
+        "pt": "Baixe vídeos (360p/720p) e áudio MP3 do YouTube, Instagram Reels, TikTok e links diretos.",
+        "th": "ดาวน์โหลดวิดีโอ (360p/720p) และเสียง MP3 จาก YouTube, Instagram Reels, TikTok และลิงก์ตรง",
+        "uk": "Завантаження відео (360p/720p) та MP3 аудіо з YouTube, TikTok, Instagram Reels і прямих посилань.",
+        "vi": "Tải video (360p/720p) và âm thanh MP3 từ YouTube, Instagram Reels, TikTok và liên kết trực tiếp.",
+        "zh-cn": "从 YouTube、Instagram Reels、TikTok 及直链下载视频（360p/720p）和 MP3 音频。"
       },
-      "version": "1.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/media_downloader-1.2.0.zip",
-      "sha256": "9d011a26d694eaddf18b0be28aef1c572602f505930aca045ea2777554a67d5a"
+      "version": "1.2.1",
+      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/media_downloader-1.2.1.zip",
+      "sha256": "ad9737ecdd1388e4255a5c5174458039b04cfa44b031022ad54f1744b24b25a6"
     },
     {
       "id": "sticker_studio",
@@ -137,7 +137,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -147,24 +147,24 @@
         "uz": "Stiker studiyasi (WebP va GIF)",
         "tr": "Çıkartma Stüdyosu (WebP, GIF & TGS)",
         "ar": "استوديو حزم الملصقات",
-        "az": "СтикерПак Студия",
+        "az": "Stiker Studiyası (WebP, GIF və TGS)",
         "de": "StickerPack Studio",
         "es": "StickerPack Studio",
         "fa": "استودیو استیکرپک",
         "fr": "StickerPack Studio",
-        "hi": "StickerPack Studio",
+        "hi": "स्टिकर स्टूडियो (WebP, GIF और TGS)",
         "id": "StickerPack Studio",
         "it": "StickerPack Studio",
-        "ja": "StickerPack Studio",
+        "ja": "ステッカー制作スタジオ (WebP/GIF/TGS)",
         "kk": "СтикерПак Студия",
-        "ko": "StickerPack Studio",
+        "ko": "스티커 스튜디오 (WebP, GIF, TGS)",
         "ky": "СтикерПак Студия",
         "pl": "StickerPack Studio",
         "pt": "StickerPack Studio",
-        "th": "StickerPack Studio",
+        "th": "สตูดิโอสติกเกอร์ (WebP, GIF & TGS)",
         "uk": "СтикерПак Студия",
         "vi": "StickerPack Studio",
-        "zh-cn": "StickerPack Studio"
+        "zh-cn": "贴纸工作室 (WebP, GIF & TGS)"
       },
       "description": {
         "en": "Pack converter and sticker generator from WebP, GIF, video, and vector TGS files with web studio.",
@@ -173,28 +173,28 @@
         "uz": "WebP, GIF va videodan stikerlar to'plamini yaratish va konvertatsiya qilish.",
         "tr": "WebP, GIF ve videodan çıkartma paketleri oluşturma ve dönüştürme stüdyosu.",
         "ar": "تحويل الملصقات أو الحزم الكاملة إلى PNG وGIF وMP4 وWebP وملف ZIP واحد.",
-        "az": "Конвертация одиночных стикеров и целых паков t.me/addstickers в PNG, GIF, MP4, WebP, Lottie JSON с выгрузкой в ZIP.",
+        "az": "Tək stikerləri və ya bütöv t.me/addstickers paketlərini PNG, GIF, MP4, WebP, Lottie JSON formatına çevirib ZIP olaraq ixrac edin.",
         "de": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
         "es": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
         "fa": "تبدیل استیکرها یا کل پک‌های تلگرام به PNG، GIF، MP4، WebP و خروجی زیپ.",
         "fr": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
-        "hi": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
+        "hi": "एकल स्टिकर या पूरे स्टिकर पैक को PNG, GIF, MP4, WebP और Lottie JSON में बदलकर ZIP में निर्यात करें।",
         "id": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
         "it": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
-        "ja": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
+        "ja": "単体スタンプやスタンプパック一式を PNG・GIF・MP4・WebP・Lottie JSON へ変換し ZIP 出力。",
         "kk": "Конвертация одиночных стикеров и целых паков t.me/addstickers в PNG, GIF, MP4, WebP, Lottie JSON с выгрузкой в ZIP.",
-        "ko": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
+        "ko": "개별 스티커 또는 전체 스티커 팩을 PNG, GIF, MP4, WebP, Lottie JSON으로 변환하여 ZIP으로 내보냅니다.",
         "ky": "Конвертация одиночных стикеров и целых паков t.me/addstickers в PNG, GIF, MP4, WebP, Lottie JSON с выгрузкой в ZIP.",
         "pl": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
         "pt": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
-        "th": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
+        "th": "แปลงสติกเกอร์เดี่ยวหรือทั้งชุดเป็น PNG, GIF, MP4, WebP, Lottie JSON แล้วส่งออกเป็นไฟล์ ZIP",
         "uk": "Конвертация одиночных стикеров и целых паков t.me/addstickers в PNG, GIF, MP4, WebP, Lottie JSON с выгрузкой в ZIP.",
         "vi": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive.",
-        "zh-cn": "Convert single stickers or full t.me/addstickers packs to PNG, GIF, MP4, WebP, Lottie JSON and export as one ZIP archive."
+        "zh-cn": "将单个贴纸或整套贴纸包转换为 PNG、GIF、MP4、WebP、Lottie JSON 并打包导出为 ZIP。"
       },
-      "version": "1.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/sticker_studio-1.2.0.zip",
-      "sha256": "7d79f3634fb3443b446be45c288a40780a8acd5feccd5093960cbb5f1b08015c"
+      "version": "1.2.1",
+      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/sticker_studio-1.2.1.zip",
+      "sha256": "f77b03166c10e0c1fb9876dd8915f9aa4c0cd7b436d45014cbd694682aa0ffa7"
     },
     {
       "id": "meme_studio",
@@ -230,7 +230,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -240,24 +240,24 @@
         "uz": "Mem studiyasi (Demotivatorlar)",
         "tr": "Meme Stüdyosu (Demotivatörler)",
         "ar": "استوديو الميمز أوفلاين",
-        "az": "Генератор Мемов и Демотиваторов",
-        "de": "MemeGen & Demotivator Studio",
-        "es": "MemeGen & Demotivator Studio",
+        "az": "Mem Studiyası (Demotivatorlar və Şablonlar)",
+        "de": "Meme Studio (Demotivatoren & Vorlagen)",
+        "es": "Meme Studio (Demotivadores y Plantillas)",
         "fa": "استودیو ساخت میم آفلاین",
-        "fr": "MemeGen & Demotivator Studio",
-        "hi": "MemeGen & Demotivator Studio",
-        "id": "MemeGen & Demotivator Studio",
-        "it": "MemeGen & Demotivator Studio",
-        "ja": "MemeGen & Demotivator Studio",
+        "fr": "Meme Studio (Démotivateurs & Modèles)",
+        "hi": "मीम स्टूडियो (डिमोटिवेटर और टेम्पलेट)",
+        "id": "Meme Studio (Demotivator & Templat)",
+        "it": "Meme Studio (Demotivator e Modelli)",
+        "ja": "ミームスタジオ (画像加工・テンプレート)",
         "kk": "Генератор Мемов и Демотиваторов",
-        "ko": "MemeGen & Demotivator Studio",
+        "ko": "밈 스튜디오 (템플릿 & 이미지 생성)",
         "ky": "Генератор Мемов и Демотиваторов",
-        "pl": "MemeGen & Demotivator Studio",
-        "pt": "MemeGen & Demotivator Studio",
-        "th": "MemeGen & Demotivator Studio",
+        "pl": "Meme Studio (Demotywatory i Szablony)",
+        "pt": "Meme Studio (Demotivators e Modelos)",
+        "th": "สตูดิโอมีม (Demotivators และเทมเพลต)",
         "uk": "Генератор Мемов и Демотиваторов",
-        "vi": "MemeGen & Demotivator Studio",
-        "zh-cn": "MemeGen & Demotivator Studio"
+        "vi": "Meme Studio (Ảnh Chế & Mẫu)",
+        "zh-cn": "表情包工作室 (黑框海报与模板)"
       },
       "description": {
         "en": "Generate demotivators, classic memes, watermark overlays, and viral image jokes.",
@@ -266,24 +266,24 @@
         "uz": "Demotivatorlar, klassik memlar va virusli rasmlar yaratish.",
         "tr": "Demotivatörler, klasik memeler ve eğlenceli görseller oluşturma aracı.",
         "ar": "صناعة الميمز والإطارات السوداء وبطاقات الاقتباس عبر تيليجرام أو واجهة الويب بدون إنترنت.",
-        "az": "Создание классических мемов, чёрных демотиваторов, карточек-цитат и блюра в Telegram или 100% офлайн Web-студии.",
-        "de": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "es": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
+        "az": "Telegram və ya 100% oflayn Web Studio vasitəsilə klassik memlər, demotivatorlar, sitat kartları və bulanıqlıq yaradın.",
+        "de": "Erstelle klassische Memes, schwarze Demotivatoren, Zitatkarten und Weichzeichner per Telegram oder Offline-Web-Studio.",
+        "es": "Crea memes clásicos, desmotivadores negros, tarjetas de citas y desenfoque por Telegram o Web Studio sin conexión.",
         "fa": "ساخت میم کلاسیک، دموتیویتور و کارت نقل‌قول در تلگرام یا استودیوی وب ۱۰۰٪ آفلاین.",
-        "fr": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "hi": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "id": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "it": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "ja": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
+        "fr": "Créez des mèmes classiques, démotivateurs, cartes de citations et flou via Telegram ou le Web Studio hors ligne.",
+        "hi": "Telegram या ऑफ़लाइन वेब स्टूडियो से क्लासिक मीम, डेमोटिवेटर, कोट कार्ड और ब्लर इफ़ेक्ट बनाएं।",
+        "id": "Buat meme klasik, demotivator, kartu kutipan, dan efek blur lewat Telegram atau Web Studio offline.",
+        "it": "Crea meme classici, demotivator, schede citazione e sfocatura via Telegram o Web Studio offline.",
+        "ja": "Telegram または完全オフラインの Web スタジオでミーム、黒枠画像、名言カード、ぼかしを作成。",
         "kk": "Создание классических мемов, чёрных демотиваторов, карточек-цитат и блюра в Telegram или 100% офлайн Web-студии.",
-        "ko": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
+        "ko": "Telegram 또는 오프라인 웹 스튜디오로 클래식 밈, 블랙 프레임 포스터, 명언 카드와 블러를 제작합니다.",
         "ky": "Создание классических мемов, чёрных демотиваторов, карточек-цитат и блюра в Telegram или 100% офлайн Web-студии.",
-        "pl": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "pt": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "th": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
+        "pl": "Twórz klasyczne memy, demotywatory, karty cytatów i rozmycie przez Telegram lub Web Studio offline.",
+        "pt": "Crie memes clássicos, demotivators, cartões de citação e desfoque pelo Telegram ou Web Studio offline.",
+        "th": "สร้างมีมคลาสสิก ภาพกรอบดำ การ์ดคำคม และภาพเบลอผ่าน Telegram หรือ Web Studio ออฟไลน์",
         "uk": "Создание классических мемов, чёрных демотиваторов, карточек-цитат и блюра в Telegram или 100% офлайн Web-студии.",
-        "vi": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio.",
-        "zh-cn": "Create classic Top/Bottom memes, black Demotivators, Quote cards and privacy blur via Telegram or 100% offline Web Studio."
+        "vi": "Tạo meme cổ điển, khung đen, thẻ trích dẫn và làm mờ ảnh qua Telegram hoặc Web Studio ngoại tuyến.",
+        "zh-cn": "通过 Telegram 或 100% 离线 Web 工作室制作经典表情包、黑框海报、语录卡片和模糊遮挡。"
       },
       "version": "1.2.0",
       "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/meme_studio-1.2.0.zip",
@@ -324,7 +324,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -334,24 +334,24 @@
         "uz": "Motivator Pro (Odatlar va Maqsadlar)",
         "tr": "Motivator Pro (Alışkanlıklar & Hedefler)",
         "ar": "بوت التحفيز ومتابعة العادات",
-        "az": "Бот-Мотиватор и Трекер Привычек",
+        "az": "Motivator Pro (Vərdişlər və Hədəflər)",
         "de": "Motivator & Habit Tracker Pro",
         "es": "Motivator & Habit Tracker Pro",
         "fa": "ربات انگیزشی و ردیاب عادات",
         "fr": "Motivator & Habit Tracker Pro",
-        "hi": "Motivator & Habit Tracker Pro",
+        "hi": "मोटिवेटर प्रो (आदतें और लक्ष्य)",
         "id": "Motivator & Habit Tracker Pro",
         "it": "Motivator & Habit Tracker Pro",
-        "ja": "Motivator & Habit Tracker Pro",
+        "ja": "モチベーター Pro (習慣・目標トラッカー)",
         "kk": "Бот-Мотиватор и Трекер Привычек",
-        "ko": "Motivator & Habit Tracker Pro",
+        "ko": "모티베이터 Pro (습관 및 목표 관리)",
         "ky": "Бот-Мотиватор и Трекер Привычек",
         "pl": "Motivator & Habit Tracker Pro",
         "pt": "Motivator & Habit Tracker Pro",
-        "th": "Motivator & Habit Tracker Pro",
+        "th": "Motivator Pro (ติดตามนิสัยและเป้าหมาย)",
         "uk": "Бот-Мотиватор и Трекер Привычек",
         "vi": "Motivator & Habit Tracker Pro",
-        "zh-cn": "Motivator & Habit Tracker Pro"
+        "zh-cn": "动力打卡 Pro (习惯与目标)"
       },
       "description": {
         "en": "Habit tracker with SQLite persistence, streak statistics, daily reminders, and quote generator.",
@@ -360,28 +360,28 @@
         "uz": "SQLite asosidagi odatlar trekeri, seriyalar statistikasi va eslatmalar.",
         "tr": "SQLite veritabanlı alışkanlık takipçisi, seri istatistikleri ve hatırlatıcılar.",
         "ar": "متتبع عادات SQLite مع بطاقات تقدم PNG وتذكيرات يومية واقتباسات بلغة التطبيق.",
-        "az": "Трекер привычек и серий в SQLite с генерацией PNG-карточек прогресса, расписанием и цитатами на языке приложения.",
+        "az": "Gündəlik xatırlatmalar, seriya statistikası, PNG irəliləyiş kartları və sitatlarla SQLite vərdiş izləyicisi.",
         "de": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
         "es": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
         "fa": "ردیاب عادات با SQLite، ساخت کارت پیشرفت PNG، یادآور روزانه و جملات انگیزشی.",
         "fr": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
-        "hi": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
+        "hi": "दैनिक अनुस्मारक, स्ट्रीक आँकड़े, PNG प्रगति कार्ड और प्रेरणादायक उद्धरणों के साथ SQLite आदत ट्रैकर।",
         "id": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
         "it": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
-        "ja": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
+        "ja": "連続記録統計・PNG週間カード・毎日のリマインダーと名言機能を備えた SQLite 習慣トラッカー。",
         "kk": "Трекер привычек и серий в SQLite с генерацией PNG-карточек прогресса, расписанием и цитатами на языке приложения.",
-        "ko": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
+        "ko": "연속 기록 통계, PNG 주간 진행 카드, 일일 알림 및 명언 생성기를 갖춘 SQLite 습관 트래커.",
         "ky": "Трекер привычек и серий в SQLite с генерацией PNG-карточек прогресса, расписанием и цитатами на языке приложения.",
         "pl": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
         "pt": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
-        "th": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
+        "th": "ตัวติดตามนิสัยบน SQLite พร้อมสถิติความต่อเนื่อง การ์ด PNG รายสัปดาห์ และคำคมสร้างแรงบันดาลใจ",
         "uk": "Трекер привычек и серий в SQLite с генерацией PNG-карточек прогресса, расписанием и цитатами на языке приложения.",
         "vi": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language.",
-        "zh-cn": "SQLite habit & streak tracker with PNG weekly progress cards, daily reminders and quotes synced with app language."
+        "zh-cn": "基于 SQLite 的习惯打卡追踪器，支持连续记录统计、PNG 进度卡片、每日提醒和语录生成。"
       },
-      "version": "1.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/motivator_pro-1.2.0.zip",
-      "sha256": "c599f65e110d2f6b54334168da981024c95cc7af16a514d11830100021c4c9ac"
+      "version": "1.2.1",
+      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/motivator_pro-1.2.1.zip",
+      "sha256": "ca0763b22ed6db3e530931547be85be0caefcf248d23964dbbdba7437abf84fa"
     },
     {
       "id": "discord_guardian",
@@ -427,24 +427,24 @@
         "uz": "Discord Guardian (Moderatsiya va Jurnallar)",
         "tr": "Discord Guardian (Otomatik Moderasyon)",
         "ar": "حارس ديسكورد Pro",
-        "az": "Discord Guardian (Модератор)",
+        "az": "Discord Guardian (Avto-Moderasiya və Loglar)",
         "de": "Discord Guardian Pro",
         "es": "Discord Guardian Pro",
         "fa": "نگهبان دیسکورد Pro",
         "fr": "Discord Guardian Pro",
-        "hi": "Discord Guardian Pro",
+        "hi": "Discord Guardian (ऑटो-मॉडरेशन और लॉग)",
         "id": "Discord Guardian Pro",
         "it": "Discord Guardian Pro",
-        "ja": "Discord Guardian Pro",
+        "ja": "Discord Guardian (自動モデレーション・ログ)",
         "kk": "Discord Guardian (Модератор)",
-        "ko": "Discord Guardian Pro",
+        "ko": "Discord Guardian (자동 관리 및 로그)",
         "ky": "Discord Guardian (Модератор)",
         "pl": "Discord Guardian Pro",
         "pt": "Discord Guardian Pro",
-        "th": "Discord Guardian Pro",
+        "th": "Discord Guardian (ดูแลเซิร์ฟเวอร์อัตโนมัติ)",
         "uk": "Discord Guardian (Модератор)",
         "vi": "Discord Guardian Pro",
-        "zh-cn": "Discord Guardian Pro"
+        "zh-cn": "Discord 守护者 (自动审核与日志)"
       },
       "description": {
         "en": "Discord bot with spam filtering, moderation logs, audit records, and offline SQLite storage.",
@@ -453,24 +453,24 @@
         "uz": "Spam filtri, moderatsiya jurnallari va SQLite bazasiga ega Discord boti.",
         "tr": "Spam filtresi, denetim kayıtları ve yerel SQLite tabanlı Discord moderasyon botu.",
         "ar": "بوت ديسكورد متكامل: حماية ضد السبام، تصفية الكلمات، نظام مستويات XP، تذاكر الدعم وسجلات SQLite.",
-        "az": "Полноценный бот для Discord-сервера: анти-спам, фильтр слов, уровни XP и рейтинг, тикеты и логи модерации в SQLite.",
+        "az": "Tam Discord server botu: anti-spam, söz filtri, XP reytinqi, dəstək biletləri və SQLite moderasiya logları.",
         "de": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
         "es": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
         "fa": "ربات کامل سرور دیسکورد: ضد اسپم، فیلتر کلمات، سیستم سطح XP، تیکت و گزارش SQLite.",
         "fr": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
-        "hi": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
+        "hi": "पूर्ण Discord सर्वर बॉट: एंटी-स्पैम सुरक्षा, शब्द फ़िल्टर, XP लीडरबोर्ड, टिकट और SQLite मॉड लॉग।",
         "id": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
         "it": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
-        "ja": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
+        "ja": "スパム対策・NGワード・XPランキング・チケット管理・SQLite 監査ログを備えた多機能 Discord ボット。",
         "kk": "Полноценный бот для Discord-сервера: анти-спам, фильтр слов, уровни XP и рейтинг, тикеты и логи модерации в SQLite.",
-        "ko": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
+        "ko": "스팸 방지, 금지어 필터, XP 리더보드, 지원 티켓, SQLite 관리 로그를 갖춘 올인원 Discord 봇.",
         "ky": "Полноценный бот для Discord-сервера: анти-спам, фильтр слов, уровни XP и рейтинг, тикеты и логи модерации в SQLite.",
         "pl": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
         "pt": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
-        "th": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
+        "th": "บอท Discord ครบวงจร: ป้องกันสแปม กรองคำหยาบ อันดับ XP ทิกเก็ตช่วยเหลือ และบันทึก SQLite",
         "uk": "Полноценный бот для Discord-сервера: анти-спам, фильтр слов, уровни XP и рейтинг, тикеты и логи модерации в SQLite.",
         "vi": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs.",
-        "zh-cn": "Full Discord server bot: anti-spam flood protection, word filter, XP leaderboard, support tickets and SQLite mod logs."
+        "zh-cn": "全能 Discord 服务器机器人：防刷屏、违禁词过滤、XP 等级榜、工单系统及 SQLite 审核日志。"
       },
       "version": "1.2.0",
       "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/discord_guardian-1.2.0.zip",
@@ -534,64 +534,64 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
-        "en": "Multi Relay (Telegram-Discord Bridge)",
-        "ru": "Multi Relay (Мост Telegram-Discord)",
-        "tg": "Multi Relay (Кӯпруки Telegram-Discord)",
-        "uz": "Multi Relay (Telegram-Discord Ko'prigi)",
-        "tr": "Multi Relay (Telegram-Discord Köprüsü)",
+        "en": "Multi Relay (RSS, GitHub & Webhooks)",
+        "ru": "Multi Relay (RSS, GitHub и Webhooks)",
+        "tg": "Multi Relay (RSS, GitHub ва Webhook)",
+        "uz": "Multi Relay (RSS, GitHub va Webhook)",
+        "tr": "Multi Relay (RSS, GitHub & Webhook)",
         "ar": "مُرسل التنبيهات المتعدد (YT/GitHub/RSS)",
-        "az": "Мультисервисный Notifier (YT/GitHub/RSS)",
+        "az": "Multi Relay (RSS, GitHub və Webhook)",
         "de": "Multi-Service Notifier (YT/GitHub/RSS)",
         "es": "Multi-Service Notifier (YT/GitHub/RSS)",
         "fa": "اطلاع‌رسان چندسرویسه (YT/GitHub/RSS)",
         "fr": "Multi-Service Notifier (YT/GitHub/RSS)",
-        "hi": "Multi-Service Notifier (YT/GitHub/RSS)",
+        "hi": "Multi Relay (RSS, GitHub और Webhook)",
         "id": "Multi-Service Notifier (YT/GitHub/RSS)",
         "it": "Multi-Service Notifier (YT/GitHub/RSS)",
-        "ja": "Multi-Service Notifier (YT/GitHub/RSS)",
+        "ja": "Multi Relay (RSS / GitHub / Webhook 通知)",
         "kk": "Мультисервисный Notifier (YT/GitHub/RSS)",
-        "ko": "Multi-Service Notifier (YT/GitHub/RSS)",
+        "ko": "Multi Relay (RSS, GitHub & Webhook 릴레이)",
         "ky": "Мультисервисный Notifier (YT/GitHub/RSS)",
         "pl": "Multi-Service Notifier (YT/GitHub/RSS)",
         "pt": "Multi-Service Notifier (YT/GitHub/RSS)",
-        "th": "Multi-Service Notifier (YT/GitHub/RSS)",
+        "th": "Multi Relay (แจ้งเตือน RSS, GitHub และ Webhook)",
         "uk": "Мультисервисный Notifier (YT/GitHub/RSS)",
         "vi": "Multi-Service Notifier (YT/GitHub/RSS)",
-        "zh-cn": "Multi-Service Notifier (YT/GitHub/RSS)"
+        "zh-cn": "多路转发器 (RSS / GitHub / Webhook)"
       },
       "description": {
-        "en": "Bi-directional message forwarder between Telegram chats, Discord webhooks, and local web dashboard.",
-        "ru": "Двусторонний ретранслятор сообщений между Telegram, Discord-вебхуками и веб-панелью.",
-        "tg": "Интиқоли дуҷонибаи паёмҳо байни Telegram, Discord ва веб-панел.",
-        "uz": "Telegram, Discord vebxuklari va veb-panel o'rtasida xabarlarni uzatuvchi tizim.",
-        "tr": "Telegram, Discord webhookları ve web kontrol paneli arasında çift yönlü mesaj iletici.",
+        "en": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
+        "ru": "Мониторинг YouTube, релизов GitHub и RSS на чистом Python с дедупликацией в SQLite и отправкой в Telegram, Discord и Webhook.",
+        "tg": "Мониторинги YouTube, нашрҳои GitHub ва RSS бо захираи SQLite ва ирсоли огоҳиҳо ба Telegram, Discord ва Webhook.",
+        "uz": "YouTube, GitHub relizlari va RSS lentalarini SQLite nazorati bilan kuzatib Telegram, Discord va Webhookga uzatuvchi bot.",
+        "tr": "YouTube, GitHub sürümleri ve RSS akışlarını SQLite ile izleyip Telegram, Discord ve Webhook'lara bildiren Python botu.",
         "ar": "مراقبة يوتيوب وإصدارات GitHub وRSS ببايثون نقي مع إرسال التنبيهات إلى تيليجرام وديسكورد وWebhook.",
-        "az": "Мониторинг YouTube, релизов GitHub и RSS на чистом Python с дедупликацией в SQLite и отправкой в Telegram, Discord и Webhook.",
+        "az": "YouTube, GitHub buraxılışları və RSS lentlərini SQLite ilə izləyib Telegram, Discord və Webhook-lara göndərən bot.",
         "de": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
         "es": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
         "fa": "پایش یوتیوب، انتشارهای گیت‌هاب و فید RSS با پایتون خالص و ارسال به تلگرام، دیسکورد و وب‌هوک.",
         "fr": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
-        "hi": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
+        "hi": "YouTube, GitHub रिलीज़ और RSS फ़ीड की निगरानी कर Telegram, Discord और Webhook पर अलर्ट भेजने वाला शुद्ध Python बॉट।",
         "id": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
         "it": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
-        "ja": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
+        "ja": "YouTube・GitHub リリース・RSS フィードを純粋な Python で監視し、SQLite で重複排除して Telegram/Discord/Webhook へ通知。",
         "kk": "Мониторинг YouTube, релизов GitHub и RSS на чистом Python с дедупликацией в SQLite и отправкой в Telegram, Discord и Webhook.",
-        "ko": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
+        "ko": "YouTube, GitHub 릴리스 및 RSS 피드를 순수 Python으로 모니터링해 Telegram, Discord, Webhook으로 전달합니다.",
         "ky": "Мониторинг YouTube, релизов GitHub и RSS на чистом Python с дедупликацией в SQLite и отправкой в Telegram, Discord и Webhook.",
         "pl": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
         "pt": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
-        "th": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
+        "th": "ติดตาม YouTube, GitHub Releases และ RSS ด้วย Python แท้ พร้อมคัดกรองซ้ำบน SQLite และส่งแจ้งเตือนไป Telegram, Discord, Webhook",
         "uk": "Мониторинг YouTube, релизов GitHub и RSS на чистом Python с дедупликацией в SQLite и отправкой в Telegram, Discord и Webhook.",
         "vi": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks.",
-        "zh-cn": "Pure-Python monitor for YouTube, GitHub Releases & RSS feeds with SQLite deduplication and alerts to Telegram, Discord & Webhooks."
+        "zh-cn": "纯 Python 监控 YouTube、GitHub 发布与 RSS 订阅源，经 SQLite 去重后推送至 Telegram、Discord 与 Webhook。"
       },
-      "version": "1.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/multi_relay-1.2.0.zip",
-      "sha256": "92f26ce22f3348cc43b6420ba485b510cbfaf9ec90ad4743025e86e1cbf85df7"
+      "version": "1.2.1",
+      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/multi_relay-1.2.1.zip",
+      "sha256": "f3d7482dd03141af6d50293f7e32e8425e26028a381c398e2d142f2ab0dde409"
     },
     {
       "id": "round_video_master",
@@ -636,7 +636,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -738,7 +738,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -840,7 +840,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -942,7 +942,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -1044,7 +1044,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -1146,7 +1146,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -1248,7 +1248,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -1351,7 +1351,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -1406,9 +1406,9 @@
         "vi": "Xóa sạch EXIF, XMP, IPTC, ICC và GPS trên ảnh, làm sạch container MP4/MOV không mất chất lượng và kiểm tra LSB.",
         "th": "ล้าง EXIF, XMP, IPTC, ICC และ GPS ออกจากรูป ล้างคอนเทนเนอร์ MP4/MOV แบบไม่ลดคุณภาพ พร้อมตรวจ LSB"
       },
-      "version": "1.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/ghost_lens_sanitizer-1.2.0.zip",
-      "sha256": "fcb39dbc796765f0fd567e4d7c4f34042c750fbcd2635014655d391c840d3a0a"
+      "version": "1.2.1",
+      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/ghost_lens_sanitizer-1.2.1.zip",
+      "sha256": "78452fd617007ecd7d70c49681850621b5e77aa56a4a71f35a8f5b2cecbac8c0"
     },
     {
       "id": "stego_vault",
@@ -1454,7 +1454,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -1509,9 +1509,9 @@
         "vi": "Ẩn và giải mã bí mật bằng AES-256-GCM bên trong ảnh PNG, WebP, BMP và WAV qua phân tán LSB.",
         "th": "ซ่อนและถอดรหัสความลับด้วย AES-256-GCM ภายในไฟล์ PNG, WebP, BMP และ WAV แบบกระจายบิต LSB"
       },
-      "version": "1.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/stego_vault-1.2.0.zip",
-      "sha256": "3780f094dbc47365053fd5d7248f6e33ce6d6aadbc8cddd835f845972e30fcc4"
+      "version": "1.2.1",
+      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/stego_vault-1.2.1.zip",
+      "sha256": "22717ced33905e11ccde1eb2bbe7e50a333b4bf57a51249265ccde5bf9e7b631"
     },
     {
       "id": "cloud_shard_backup",
@@ -1605,12 +1605,12 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
-      "version": "1.2.0",
-      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/cloud_shard_backup-1.2.0.zip",
-      "sha256": "98647428dee9d915f8697b706600267384a13ac10627b73d99337f28e201f5c0"
+      "version": "1.2.1",
+      "zipUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/dist/cloud_shard_backup-1.2.1.zip",
+      "sha256": "44fa4b375084d2104fe4fc7c72d258b23240dea9926b65c3045abafd274204e9"
     },
     {
       "id": "doc_scanner_lens",
@@ -1707,7 +1707,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -1810,7 +1810,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -1912,7 +1912,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2011,7 +2011,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2110,7 +2110,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2202,7 +2202,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2294,7 +2294,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2393,7 +2393,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2492,7 +2492,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2591,7 +2591,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "version": "1.2.0",
@@ -2668,7 +2668,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -2753,7 +2753,7 @@
           "required": false,
           "secret": false,
           "defaultValue": "5",
-          "hint": "5 = Душанбе/Ташкент, 3 = Москва"
+          "hint": "5 = Dushanbe/Tashkent, 3 = Moscow, 0 = UTC"
         },
         {
           "key": "DIGEST_TIME",
@@ -2772,7 +2772,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -2869,7 +2869,7 @@
           "required": false,
           "secret": false,
           "defaultValue": "сом.",
-          "hint": "сом. / ₽ / $"
+          "hint": "$ / € / ₽ / TJS"
         },
         {
           "key": "MIN_ORDER",
@@ -2882,7 +2882,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {
@@ -2986,7 +2986,7 @@
           "key": "TELEGRAM_PROXY",
           "required": false,
           "secret": false,
-          "hint": "socks5h://IP:1080 / http://IP:8080 (если Telegram заблокирован)"
+          "hint": "socks5h://IP:1080 / http://IP:8080 (if Telegram is blocked)"
         }
       ],
       "title": {

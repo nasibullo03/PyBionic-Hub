@@ -70,4 +70,4 @@ PyBionic está preparado para el despliegue y desarrollo autónomo de código po
 
 ## 📄 Licencia y Autor
 
-- Distribuido bajo licencia **GNU Affero General Public License v3.0 (AAGPL-3.0)**. Desarrollado por **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- Distribuido bajo licencia **GNU Affero General Public License v3.0 (AGPL-3.0)**. Desarrollado por **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

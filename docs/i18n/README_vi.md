@@ -70,4 +70,4 @@ PyBionic được thiết kế tối ưu cho trợ lý AI lập trình và tri�
 
 ## 📄 Giấy phép & Tác giả
 
-- Phát hành dưới giấy phép mã nguồn mở **GNU Affero General Public License v3.0 (AAGPL-3.0)**. Tác giả: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- Phát hành dưới giấy phép mã nguồn mở **GNU Affero General Public License v3.0 (AGPL-3.0)**. Tác giả: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

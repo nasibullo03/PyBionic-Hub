@@ -70,4 +70,4 @@ PyBionic оптимізовано для автономного написанн
 
 ## 📄 Ліцензія та авторство
 
-- Поширюється за вільною ліцензією **GNU Affero General Public License v3.0 (AAGPL-3.0)**. Розробник: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- Поширюється за вільною ліцензією **GNU Affero General Public License v3.0 (AGPL-3.0)**. Розробник: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

@@ -70,4 +70,4 @@ PyBionic को एआई सहायकों द्वारा कोड ल
 
 ## 📄 लाइसेंस और लेखक
 
-- **GNU Affero General Public License v3.0 (AAGPL-3.0)** के तहत लाइसेंस प्राप्त। डेवलपर: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03))।
+- **GNU Affero General Public License v3.0 (AGPL-3.0)** के तहत लाइसेंस प्राप्त। डेवलपर: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03))।

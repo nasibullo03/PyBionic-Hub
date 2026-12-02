@@ -70,4 +70,4 @@
 
 ## 📄 الترخيص والمؤلف
 
-- مرخص تحت رخصة **GNU Affero General Public License v3.0 (AAGPL-3.0)** الحرة. المطور: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- مرخص تحت رخصة **GNU Affero General Public License v3.0 (AGPL-3.0)** الحرة. المطور: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

@@ -70,4 +70,4 @@ PyBionic жасалма интеллект жардамчыларынын өз �
 
 ## 📄 Лицензия жана автор
 
-- **GNU Affero General Public License v3.0 (AAGPL-3.0)** ачык лицензиясы боюнча таратылат. Иштеп чыгуучу: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- **GNU Affero General Public License v3.0 (AGPL-3.0)** ачык лицензиясы боюнча таратылат. Иштеп чыгуучу: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

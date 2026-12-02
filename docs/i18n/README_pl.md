@@ -70,4 +70,4 @@ PyBionic został zoptymalizowany pod kątem autonomicznego tworzenia kodu przez 
 
 ## 📄 Licencja i Autor
 
-- Oprogramowanie objęte licencją **GNU Affero General Public License v3.0 (AAGPL-3.0)**. Autor: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- Oprogramowanie objęte licencją **GNU Affero General Public License v3.0 (AGPL-3.0)**. Autor: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

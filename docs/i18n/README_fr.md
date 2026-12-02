@@ -70,4 +70,4 @@ PyBionic est entièrement optimisé pour la génération de code et le contrôle
 
 ## 📄 Licence et Auteur
 
-- Distribué sous licence libre **GNU Affero General Public License v3.0 (AAGPL-3.0)**. Auteur et développeur : **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- Distribué sous licence libre **GNU Affero General Public License v3.0 (AGPL-3.0)**. Auteur et développeur : **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

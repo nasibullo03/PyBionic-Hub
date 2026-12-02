@@ -419,8 +419,8 @@
     "tg_stats_text": {
       "ru": "📊 <b>Статистика Ghost Lens Sanitizer:</b>\n\n🧹 Очищено файлов: <b>{total_jobs}</b>\n📍 Стерто GPS меток: <b>{total_gps}</b>\n🏷 Удалено метаданных: <b>{total_tags}</b>\n🔍 Стегано-проверок: <b>{total_stego}</b>",
       "en": "📊 <b>Ghost Lens Sanitizer Statistics:</b>\n\n🧹 Files sanitized: <b>{total_jobs}</b>\n📍 GPS tags scrubbed: <b>{total_gps}</b>\n🏷 Metadata tags purged: <b>{total_tags}</b>\n🔍 Stego scans performed: <b>{total_stego}</b>",
-      "tg": "📊 <b>Омори Ghost Lens Sanitizer:</b>\n\n🧹 Файлҳои тозашуда: <b>{total_jobs}</b>\n📍 Нишонаҳои GPS-и нестшуда: <b>{total_gps}</b>\n🏷 Метамаълумоти тозашуда: <b>{total_tags}</b>",
-      "uz": "📊 <b>Ghost Lens Sanitizer Statistikasi:</b>\n\n🧹 Tozalangan fayllar: <b>{total_jobs}</b>\n📍 O'chirilgan GPS belgilari: <b>{total_gps}</b>\n🏷 Tozalangan parametrlar: <b>{total_tags}</b>",
+      "tg": "📊 <b>Омори Ghost Lens Sanitizer:</b>\n\n🧹 Файлҳои тозашуда: <b>{total_jobs}</b>\n📍 Нишонаҳои GPS-и нестшуда: <b>{total_gps}</b>\n🏷 Метамаълумоти тозашуда: <b>{total_tags}</b>\n🔍 Санҷишҳои стего: <b>{total_stego}</b>",
+      "uz": "📊 <b>Ghost Lens Sanitizer Statistikasi:</b>\n\n🧹 Tozalangan fayllar: <b>{total_jobs}</b>\n📍 O'chirilgan GPS belgilari: <b>{total_gps}</b>\n🏷 Tozalangan parametrlar: <b>{total_tags}</b>\n🔍 Stego tekshiruvlar: <b>{total_stego}</b>",
       "tr": "📊 <b>Ghost Lens Sanitizer Statistics:</b>\n\n🧹 Files sanitized: <b>{total_jobs}</b>\n📍 GPS tags scrubbed: <b>{total_gps}</b>\n🏷 Metadata tags purged: <b>{total_tags}</b>\n🔍 Stego scans performed: <b>{total_stego}</b>",
       "es": "📊 <b>Ghost Lens Sanitizer Statistics:</b>\n\n🧹 Files sanitized: <b>{total_jobs}</b>\n📍 GPS tags scrubbed: <b>{total_gps}</b>\n🏷 Metadata tags purged: <b>{total_tags}</b>\n🔍 Stego scans performed: <b>{total_stego}</b>",
       "de": "📊 <b>Ghost Lens Sanitizer Statistics:</b>\n\n🧹 Files sanitized: <b>{total_jobs}</b>\n📍 GPS tags scrubbed: <b>{total_gps}</b>\n🏷 Metadata tags purged: <b>{total_tags}</b>\n🔍 Stego scans performed: <b>{total_stego}</b>",
@@ -445,8 +445,8 @@
     "tg_settings_text": {
       "ru": "⚙️ <b>Настройки очистки метаданных:</b>\n\n• Режим: <b>{mode}</b>\n• Выходной формат: <b>{format_out}</b>\n• Стегано-анализ: <b>{stego_enabled}</b>\n\nВыберите нужный параметр на клавиатуре ниже:",
       "en": "⚙️ <b>Metadata Scrubbing Settings:</b>\n\n• Mode: <b>{mode}</b>\n• Output Format: <b>{format_out}</b>\n• Stego Canary Scan: <b>{stego_enabled}</b>\n\nChoose a setting using keyboard below:",
-      "tg": "⚙️ <b>Танзимоти тозакунии метамаълумот:</b>\n\n• Реҷа: <b>{mode}</b>\n• Формати натиҷа: <b>{format_out}</b>",
-      "uz": "⚙️ <b>Metama'lumotlarni tozalash sozlamalari:</b>\n\n• Rejim: <b>{mode}</b>\n• Chiqish formati: <b>{format_out}</b>",
+      "tg": "⚙️ <b>Танзимоти тозакунии метамаълумот:</b>\n\n• Реҷа: <b>{mode}</b>\n• Формати натиҷа: <b>{format_out}</b>\n• Санҷиши стего: <b>{stego_enabled}</b>\n\nТанзимотро аз менюи поён интихоб кунед:",
+      "uz": "⚙️ <b>Metama'lumotlarni tozalash sozlamalari:</b>\n\n• Rejim: <b>{mode}</b>\n• Chiqish formati: <b>{format_out}</b>\n• Stego tekshiruvi: <b>{stego_enabled}</b>\n\nQuyidagi tugmalar orqali sozlang:",
       "tr": "⚙️ <b>Metadata Scrubbing Settings:</b>\n\n• Mode: <b>{mode}</b>\n• Output Format: <b>{format_out}</b>\n• Stego Canary Scan: <b>{stego_enabled}</b>\n\nChoose a setting using keyboard below:",
       "es": "⚙️ <b>Metadata Scrubbing Settings:</b>\n\n• Mode: <b>{mode}</b>\n• Output Format: <b>{format_out}</b>\n• Stego Canary Scan: <b>{stego_enabled}</b>\n\nChoose a setting using keyboard below:",
       "de": "⚙️ <b>Metadata Scrubbing Settings:</b>\n\n• Mode: <b>{mode}</b>\n• Output Format: <b>{format_out}</b>\n• Stego Canary Scan: <b>{stego_enabled}</b>\n\nChoose a setting using keyboard below:",
@@ -497,8 +497,8 @@
     "tg_clean_done": {
       "ru": "🛡 <b>Файл успешно очищен!</b>\n\n• Удалено тегов EXIF: <b>{tags_count}</b>\n• GPS координаты: <b>{gps_status}</b>\n• Исходный размер: <b>{orig_size}</b>\n• Очищенный размер: <b>{clean_size}</b>\n• LSB энтропия: <b>{entropy_val}</b> ({entropy_desc})\n\nЧистый файл отправлен ниже 👇",
       "en": "🛡 <b>File successfully sanitized!</b>\n\n• Stripped EXIF tags: <b>{tags_count}</b>\n• GPS Coordinates: <b>{gps_status}</b>\n• Original Size: <b>{orig_size}</b>\n• Clean Size: <b>{clean_size}</b>\n• LSB Entropy: <b>{entropy_val}</b> ({entropy_desc})\n\nCleaned file attached below 👇",
-      "tg": "🛡 <b>Файл бомуваффақият тоза карда шуд!</b>\n\n• Барчаспҳои нестшуда: <b>{tags_count}</b>\n• Ҳолати GPS: <b>{gps_status}</b>",
-      "uz": "🛡 <b>Fayl muvaffaqiyatli tozalandi!</b>\n\n• O'chirilgan teglar: <b>{tags_count}</b>\n• GPS holati: <b>{gps_status}</b>",
+      "tg": "🛡 <b>Файл бомуваффақият тоза карда шуд!</b>\n\n• Барчаспҳои нестшуда: <b>{tags_count}</b>\n• Ҳолати GPS: <b>{gps_status}</b>\n• Ҳаҷми аслӣ: <b>{orig_size}</b>\n• Пас аз тозакунӣ: <b>{clean_size}</b>\n• Энтропияи LSB: <b>{entropy_val}</b> ({entropy_desc})\n\nФайли тозашуда дар зер 👇",
+      "uz": "🛡 <b>Fayl muvaffaqiyatli tozalandi!</b>\n\n• O'chirilgan teglar: <b>{tags_count}</b>\n• GPS holati: <b>{gps_status}</b>\n• Asl hajmi: <b>{orig_size}</b>\n• Tozalangan hajmi: <b>{clean_size}</b>\n• LSB entropiyasi: <b>{entropy_val}</b> ({entropy_desc})\n\nTozalangan fayl pastda 👇",
       "tr": "🛡 <b>File successfully sanitized!</b>\n\n• Stripped EXIF tags: <b>{tags_count}</b>\n• GPS Coordinates: <b>{gps_status}</b>\n• Original Size: <b>{orig_size}</b>\n• Clean Size: <b>{clean_size}</b>\n• LSB Entropy: <b>{entropy_val}</b> ({entropy_desc})\n\nCleaned file attached below 👇",
       "es": "🛡 <b>File successfully sanitized!</b>\n\n• Stripped EXIF tags: <b>{tags_count}</b>\n• GPS Coordinates: <b>{gps_status}</b>\n• Original Size: <b>{orig_size}</b>\n• Clean Size: <b>{clean_size}</b>\n• LSB Entropy: <b>{entropy_val}</b> ({entropy_desc})\n\nCleaned file attached below 👇",
       "de": "🛡 <b>File successfully sanitized!</b>\n\n• Stripped EXIF tags: <b>{tags_count}</b>\n• GPS Coordinates: <b>{gps_status}</b>\n• Original Size: <b>{orig_size}</b>\n• Clean Size: <b>{clean_size}</b>\n• LSB Entropy: <b>{entropy_val}</b> ({entropy_desc})\n\nCleaned file attached below 👇",

@@ -70,4 +70,4 @@ PyBionic ได้รับการออกแบบให้เหมาะ�
 
 ## 📄 สิทธิ์การใช้งานและผู้พัฒนา
 
-- เผยแพร่ภายใต้ใบอนุญาต **GNU Affero General Public License v3.0 (AAGPL-3.0)** พัฒนาโดย **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03))
+- เผยแพร่ภายใต้ใบอนุญาต **GNU Affero General Public License v3.0 (AGPL-3.0)** พัฒนาโดย **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03))

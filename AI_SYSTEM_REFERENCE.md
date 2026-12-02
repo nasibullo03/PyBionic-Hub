@@ -63,7 +63,7 @@ Every bot project is stored in its own isolated directory:
   "id": "my_telegram_bot",
   "name": "My Telegram Bot",
   "entryFile": "main.py",
-  "restartPolicy": "ALWAYS",
+  "restartPolicy": "ALWAYS_BACKOFF",
   "maxMemoryMb": 256,
   "stopTimeoutSec": 3,
   "healthCheckPort": 8080,
@@ -98,8 +98,8 @@ print(f"[PYBIONIC_WEB:{PORT}]", flush=True)
 ## 4. 24/7 Hosting & Watchdog Lifecycle
 
 ### Restart Policies:
-- **`ALWAYS` (Default):** The bot is automatically restarted 24/7 if it exits, crashes, or after phone reboot. Uses exponential backoff (2s ➔ 4s ➔ 8s ➔ ... up to 60s).
-- **`ON_FAILURE`:** Restarts only if exit code != 0.
+- **`ALWAYS_BACKOFF` (Default, Web Studio alias `ALWAYS`):** The bot is automatically restarted 24/7 if it exits, crashes, or after phone reboot. Uses exponential backoff (2s ➔ 4s ➔ 8s ➔ ... up to 60s).
+- **`ON_CRASH` (Web Studio alias `ON_FAILURE`):** Restarts only if exit code != 0.
 - **`NEVER`:** Does not restart once terminated.
 
 ### Process Termination:

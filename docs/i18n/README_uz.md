@@ -70,4 +70,4 @@ PyBionic sun'iy intellekt yordamchilari tomonidan avtonom kod yozish va botlarni
 
 ## 📄 Litsenziya va muallif
 
-- **GNU Affero General Public License v3.0 (AAGPL-3.0)** ochiq litsenziyasi ostida tarqatiladi. Muallif va dasturchi: **Nasibullo Xalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- **GNU Affero General Public License v3.0 (AGPL-3.0)** ochiq litsenziyasi ostida tarqatiladi. Muallif va dasturchi: **Nasibullo Xalilov** ([@nasibullo03](https://github.com/nasibullo03)).

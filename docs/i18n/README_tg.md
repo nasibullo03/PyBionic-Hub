@@ -70,4 +70,4 @@ PyBionic барои кори худмухтор ва тавлиди код та�
 
 ## 📄 Литсензия ва муаллиф
 
-- Таҳти литсензияи кушодаи **GNU Affero General Public License v3.0 (AAGPL-3.0)** нашр шудааст. Муаллиф ва таҳиягар: **Насибулло Халилов** ([@nasibullo03](https://github.com/nasibullo03)).
+- Таҳти литсензияи кушодаи **GNU Affero General Public License v3.0 (AGPL-3.0)** нашр шудааст. Муаллиф ва таҳиягар: **Насибулло Халилов** ([@nasibullo03](https://github.com/nasibullo03)).

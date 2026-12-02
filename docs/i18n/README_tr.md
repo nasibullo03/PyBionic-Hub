@@ -70,4 +70,4 @@ PyBionic, yapay zeka asistanlarının otonom bot yazması ve yönetmesi için op
 
 ## 📄 Lisans ve Geliştirici
 
-- **GNU Affero General Public License v3.0 (AAGPL-3.0)** altında lisanslanmıştır. Geliştirici: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- **GNU Affero General Public License v3.0 (AGPL-3.0)** altında lisanslanmıştır. Geliştirici: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

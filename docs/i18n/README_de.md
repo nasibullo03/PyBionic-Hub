@@ -70,4 +70,4 @@ PyBionic ist für die autonome Codegenerierung durch KI-Assistenten optimiert. D
 
 ## 📄 Lizenz & Autor
 
-- Lizenziert unter der **GNU Affero General Public License v3.0 (AAGPL-3.0)**. Entwickelt von **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- Lizenziert unter der **GNU Affero General Public License v3.0 (AGPL-3.0)**. Entwickelt von **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

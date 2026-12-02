@@ -70,4 +70,4 @@
 
 ## 📄 مجوز و توسعه‌دهنده
 
-- تحت مجوز آزاد **GNU Affero General Public License v3.0 (AAGPL-3.0)** منتشر شده است. توسعه‌دهنده: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- تحت مجوز آزاد **GNU Affero General Public License v3.0 (AGPL-3.0)** منتشر شده است. توسعه‌دهنده: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

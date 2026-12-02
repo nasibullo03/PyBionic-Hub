@@ -70,4 +70,4 @@ PyBionic süni intellekt köməkçiləri tərəfindən avtonom kod yazmaq və bo
 
 ## 📄 Lisenziya və müəllif
 
-- **GNU Affero General Public License v3.0 (AAGPL-3.0)** açıq lisenziyası ilə yayılır. Tərtibatçı: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- **GNU Affero General Public License v3.0 (AGPL-3.0)** açıq lisenziyası ilə yayılır. Tərtibatçı: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

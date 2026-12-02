@@ -341,8 +341,8 @@
     "tg_stats_text": {
       "ru": "📊 <b>Статистика Stego Vault:</b>\n\n🔒 Внедрено секретов: <b>{total_embeds}</b>\n🔓 Извлечено секретов: <b>{total_extracts}</b>\n💾 Спрятано байт: <b>{total_bytes_hidden}</b>\n🛡 Безопасность: <b>AES-256-GCM + PBKDF2</b>",
       "en": "📊 <b>Stego Vault Statistics:</b>\n\n🔒 Embedded secrets: <b>{total_embeds}</b>\n🔓 Extracted secrets: <b>{total_extracts}</b>\n💾 Hidden payload bytes: <b>{total_bytes_hidden}</b>\n🛡 Security: <b>AES-256-GCM + PBKDF2</b>",
-      "tg": "📊 <b>Омори Stego Vault:</b>\n\n🔒 Маълумоти пинҳоншуда: <b>{total_embeds}</b>\n🔓 Маълумоти кушодашуда: <b>{total_extracts}</b>",
-      "uz": "📊 <b>Stego Vault Statistikasi:</b>\n\n🔒 Yashirilgan sirlar: <b>{total_embeds}</b>\n🔓 Chiqarilgan sirlar: <b>{total_extracts}</b>",
+      "tg": "📊 <b>Омори Stego Vault:</b>\n\n🔒 Маълумоти пинҳоншуда: <b>{total_embeds}</b>\n🔓 Маълумоти кушодашуда: <b>{total_extracts}</b>\n💾 Байтҳои пинҳоншуда: <b>{total_bytes_hidden}</b>\n🛡 Ҳифз: <b>AES-256-GCM + PBKDF2</b>",
+      "uz": "📊 <b>Stego Vault Statistikasi:</b>\n\n🔒 Yashirilgan sirlar: <b>{total_embeds}</b>\n🔓 Chiqarilgan sirlar: <b>{total_extracts}</b>\n💾 Yashirilgan baytlar: <b>{total_bytes_hidden}</b>\n🛡 Himoya: <b>AES-256-GCM + PBKDF2</b>",
       "tr": "📊 <b>Stego Vault Statistics:</b>\n\n🔒 Embedded secrets: <b>{total_embeds}</b>\n🔓 Extracted secrets: <b>{total_extracts}</b>\n💾 Hidden payload bytes: <b>{total_bytes_hidden}</b>\n🛡 Security: <b>AES-256-GCM + PBKDF2</b>",
       "es": "📊 <b>Stego Vault Statistics:</b>\n\n🔒 Embedded secrets: <b>{total_embeds}</b>\n🔓 Extracted secrets: <b>{total_extracts}</b>\n💾 Hidden payload bytes: <b>{total_bytes_hidden}</b>\n🛡 Security: <b>AES-256-GCM + PBKDF2</b>",
       "de": "📊 <b>Stego Vault Statistics:</b>\n\n🔒 Embedded secrets: <b>{total_embeds}</b>\n🔓 Extracted secrets: <b>{total_extracts}</b>\n💾 Hidden payload bytes: <b>{total_bytes_hidden}</b>\n🛡 Security: <b>AES-256-GCM + PBKDF2</b>",
@@ -471,8 +471,8 @@
     "tg_embed_done": {
       "ru": "🔐 <b>Секрет успешно внедрен!</b>\n\n• Зашифровано: <b>{payload_size}</b> байт\n• Использовано емкости: <b>{capacity_used}%</b>\n• Алгоритм: <b>AES-256-GCM</b>\n\nКонтейнер со скрытыми данными отправлен ниже 👇\n<i>Сохраняйте и пересылайте только как документ (без сжатия)!</i>",
       "en": "🔐 <b>Secret successfully embedded!</b>\n\n• Encrypted Payload: <b>{payload_size}</b> bytes\n• Capacity Utilized: <b>{capacity_used}%</b>\n• Cipher: <b>AES-256-GCM</b>\n\nStego carrier attached below 👇\n<i>Save and transfer strictly as document (uncompressed)!</i>",
-      "tg": "🔐 <b>Маълумот пинҳон карда шуд!</b>\n\nФайл дар зер фиристода шуд 👇",
-      "uz": "🔐 <b>Sir muvaffaqiyatli yashirildi!</b>\n\nFayl pastda yuborildi 👇",
+      "tg": "🔐 <b>Маълумот пинҳон карда шуд!</b>\n\n• Ҳаҷми рамзшуда: <b>{payload_size}</b> байт\n• Зарфияти истифодашуда: <b>{capacity_used}%</b>\n• Алгоритм: <b>AES-256-GCM</b>\n\nФайл дар зер фиристода шуд 👇",
+      "uz": "🔐 <b>Sir muvaffaqiyatli yashirildi!</b>\n\n• Shifrlangan hajm: <b>{payload_size}</b> bayt\n• Sigʻim bandligi: <b>{capacity_used}%</b>\n• Shifr: <b>AES-256-GCM</b>\n\nFayl pastda yuborildi 👇",
       "tr": "🔐 <b>Secret successfully embedded!</b>\n\n• Encrypted Payload: <b>{payload_size}</b> bytes\n• Capacity Utilized: <b>{capacity_used}%</b>\n• Cipher: <b>AES-256-GCM</b>\n\nStego carrier attached below 👇\n<i>Save and transfer strictly as document (uncompressed)!</i>",
       "es": "🔐 <b>Secret successfully embedded!</b>\n\n• Encrypted Payload: <b>{payload_size}</b> bytes\n• Capacity Utilized: <b>{capacity_used}%</b>\n• Cipher: <b>AES-256-GCM</b>\n\nStego carrier attached below 👇\n<i>Save and transfer strictly as document (uncompressed)!</i>",
       "de": "🔐 <b>Secret successfully embedded!</b>\n\n• Encrypted Payload: <b>{payload_size}</b> bytes\n• Capacity Utilized: <b>{capacity_used}%</b>\n• Cipher: <b>AES-256-GCM</b>\n\nStego carrier attached below 👇\n<i>Save and transfer strictly as document (uncompressed)!</i>",
@@ -497,8 +497,8 @@
     "tg_extract_done": {
       "ru": "🔓 <b>Секрет успешно расшифрован!</b>\n\n• Аутентификация GCM: <b>Подтверждена ✅</b>\n• Размер секрета: <b>{payload_size}</b> байт\n\nРасшифрованные данные:",
       "en": "🔓 <b>Secret successfully decrypted!</b>\n\n• GCM Authentication: <b>Verified ✅</b>\n• Secret Size: <b>{payload_size}</b> bytes\n\nDecrypted payload:",
-      "tg": "🔓 <b>Маълумот бомуваффақият кушода шуд!</b>",
-      "uz": "🔓 <b>Sir muvaffaqiyatli ochildi!</b>",
+      "tg": "🔓 <b>Маълумот бомуваффақият кушода шуд!</b>\n\n• Санҷиши GCM: <b>Тасдиқ шуд ✅</b>\n• Ҳаҷми аслӣ: <b>{payload_size}</b> байт\n\nМатни кушодашуда:",
+      "uz": "🔓 <b>Sir muvaffaqiyatli ochildi!</b>\n\n• GCM tasdigʻi: <b>Tasdiqlandi ✅</b>\n• Hajmi: <b>{payload_size}</b> bayt\n\nOchilgan maʼlumot:",
       "tr": "🔓 <b>Secret successfully decrypted!</b>\n\n• GCM Authentication: <b>Verified ✅</b>\n• Secret Size: <b>{payload_size}</b> bytes\n\nDecrypted payload:",
       "es": "🔓 <b>Secret successfully decrypted!</b>\n\n• GCM Authentication: <b>Verified ✅</b>\n• Secret Size: <b>{payload_size}</b> bytes\n\nDecrypted payload:",
       "de": "🔓 <b>Secret successfully decrypted!</b>\n\n• GCM Authentication: <b>Verified ✅</b>\n• Secret Size: <b>{payload_size}</b> bytes\n\nDecrypted payload:",

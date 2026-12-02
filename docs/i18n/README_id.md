@@ -70,4 +70,4 @@ PyBionic dioptimalkan untuk pembuatan dan eksekusi kode otomatis oleh asisten AI
 
 ## 📄 Lisensi & Pengembang
 
-- Didistribusikan di bawah lisensi terbuka **GNU Affero General Public License v3.0 (AAGPL-3.0)**. Pengembang: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- Didistribusikan di bawah lisensi terbuka **GNU Affero General Public License v3.0 (AGPL-3.0)**. Pengembang: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

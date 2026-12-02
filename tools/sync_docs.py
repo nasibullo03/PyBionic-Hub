@@ -43,6 +43,9 @@ def validate_localized_map(obj: object, label: str, errors: list[str]) -> None:
     missing = [lang for lang in EXPECTED_LANGS if not str(obj.get(lang, "")).strip()]
     if missing:
         errors.append(f"{label}: missing/blank languages {missing}")
+    corrupted = [lang for lang in EXPECTED_LANGS if "\ufffd" in str(obj.get(lang, "")) or "???" in str(obj.get(lang, ""))]
+    if corrupted:
+        errors.append(f"{label}: corrupted encoding/placeholders in {corrupted}")
 
 
 def validate_docs_manifest(manifest: dict, channel_id: str, errors: list[str]) -> None:

@@ -70,4 +70,4 @@ PyBionicはAIアシスタントによる自律的なコード生成と展開に�
 
 ## 📄 ライセンスと開発者
 
-- **GNU Affero General Public License v3.0 (AAGPL-3.0)** に基づいて公開されています。開発者：**Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03))。
+- **GNU Affero General Public License v3.0 (AGPL-3.0)** に基づいて公開されています。開発者：**Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03))。

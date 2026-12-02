@@ -70,17 +70,38 @@ def check_catalog() -> list[str]:
     return err
 
 
+PLACEHOLDER_RX = re.compile(r"\{([a-zA-Z0-9_]+)\}")
+
+
 def check_locales() -> list[str]:
     err = []
     for lp in sorted(T.glob("*/locales.json")):
+        bot_id = lp.parent.name
         try:
             data = json.loads(lp.read_text(encoding="utf-8"))
         except Exception as e:  # noqa: BLE001
-            err.append(f"{lp.parent.name}/locales.json: не читается: {e}")
+            err.append(f"{bot_id}/locales.json: не читается: {e}")
             continue
-        for key, val in data.get("strings", {}).items():
-            if isinstance(val, dict) and not ({"ru", "en"} <= set(val)):
-                err.append(f"{lp.parent.name}/locales.json: у '{key}' нет ru или en")
+        strings = data.get("strings", {})
+        lang_counts: set[int] = set()
+        for key, val in strings.items():
+            if not isinstance(val, dict):
+                continue
+            if not ({"ru", "en"} <= set(val)):
+                err.append(f"{bot_id}/locales.json: у '{key}' нет ru или en")
+            lang_counts.add(len(val))
+            en_ph = set(PLACEHOLDER_RX.findall(str(val.get("en", ""))))
+            for lang, raw in val.items():
+                txt = str(raw)
+                if not txt.strip():
+                    err.append(f"{bot_id}/locales.json[{key}].{lang}: пустой перевод")
+                if "\ufffd" in txt:
+                    err.append(f"{bot_id}/locales.json[{key}].{lang}: битая кодировка U+FFFD")
+                ph = set(PLACEHOLDER_RX.findall(txt))
+                if en_ph and ph != en_ph:
+                    err.append(f"{bot_id}/locales.json[{key}].{lang}: несовпадение {sorted(ph)} != {sorted(en_ph)}")
+        if len(lang_counts) > 1:
+            err.append(f"{bot_id}/locales.json: разное число языков по ключам {sorted(lang_counts)}")
     return err
 
 

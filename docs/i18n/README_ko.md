@@ -70,4 +70,4 @@ PyBionic은 AI 도우미가 자율적으로 코드를 작성하고 배포할 수
 
 ## 📄 라이선스 및 개발자
 
-- **GNU Affero General Public License v3.0 (AAGPL-3.0)**에 따라 배포됩니다. 개발자: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).
+- **GNU Affero General Public License v3.0 (AGPL-3.0)**에 따라 배포됩니다. 개발자: **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

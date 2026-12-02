@@ -3,7 +3,7 @@
 [![Release](https://img.shields.io/badge/Release-v2.2.0-00E5FF.svg?style=for-the-badge&logo=android&logoColor=black)](https://github.com/nasibullo03/PyBionic/releases/latest)
 [![Python](https://img.shields.io/badge/Python-3.14.10_Bionic-FFD700.svg?style=for-the-badge&logo=python&logoColor=black)](https://python.org)
 [![Platform](https://img.shields.io/badge/Platform-Android_8.0+-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://android.com)
-[![License](https://img.shields.io/badge/License-Proprietary-red.svg?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL_v3-blue.svg?style=for-the-badge)](LICENSE)
 
 ---
 
@@ -80,5 +80,5 @@ PyBionic is fully optimized for programmatic inspection and autonomous bot deplo
 
 ## 📄 License & Credits
 
-- Copyright (c) 2026 Nasibullo Khalilov. All Rights Reserved. Proprietary software.
+- BotHub templates and documentation are licensed under **GNU AGPLv3** ([LICENSE](LICENSE)); the compiled PyBionic Runner Android APK is proprietary software.
 - Developed by **Nasibullo Khalilov** ([@nasibullo03](https://github.com/nasibullo03)).

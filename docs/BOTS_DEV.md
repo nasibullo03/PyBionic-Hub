@@ -35,7 +35,7 @@ tools/                  ← скрипты (ниже)
 
 ## Веб-страницы ботов `pybionic_web.py`
 
-У 26 ботов есть веб-студия (открывается из приложения на `127.0.0.1:<WEB_PORT>`). Все они сделаны на одном модуле,
+У 26 из 30 ботов есть веб-студия (открывается из приложения на `127.0.0.1:<WEB_PORT>`); 4 текстовых Telegram-бота (`ai_assistant`, `reminder_planner`, `shop_orders`, `finance_budget`) работают без веб-интерфейса. Все веб-студии сделаны на одном модуле,
 поэтому выглядят одинаково: стеклянная шапка, анимированный фон, шрифты Onest + Unbounded, тёмная и светлая тема, телефон.
 
 | Что | Зачем |
@@ -64,9 +64,7 @@ API-адреса ботов (`/api/...`) при переделке страни�
 ## Новый бот
 
 1. Папка `templates/<id>/` с `main.py` (функция `main()`), `locales.json`, `requirements.txt`.
-2. Запись в `catalog.json`: `id`, `category`, `fields`, `title` и `description` (словари языков, минимум `en` и `ru`), `version: "1.0.0"`.
+2. Запись в `catalog.json`: `id`, `category`, `fields`, `title` и `description` (словари языков — 24 языка для основного каталога, минимум `en` и `ru`), `version: "1.0.0"`. Во всех строках `locales.json` должны совпадать имена `{плейсхолдеров}` между языками; при отсутствии редкой локали `i18n.py` откатывается к `en` -> `ru`.
 3. Шаги 2–5 выше.
 
-Категории приложения сейчас: `DOWNLOADERS`, `MEDIA_STICKERS`, `PRODUCTIVITY`, `DISCORD_MULTI`.
-Незнакомая категория (`UTILITIES`, `BUSINESS`, `AI_ASSISTANTS`, `DEVELOPER_TOOLS`, `MODERATION`) показывается во вкладке «Продуктивность» —
-чтобы у них были свои вкладки, добавьте значения в enum категорий приложения.
+Поддерживаемые категории `BotHubCategory` в приложении: `DOWNLOADERS`, `MEDIA_STICKERS`, `PRODUCTIVITY`, `DISCORD_MULTI`, `UTILITIES`, `BUSINESS`, `AI_ASSISTANTS`, `DEVELOPER_TOOLS`, `MODERATION` (все 9 отображаются отдельными вкладками; неизвестная категория попадает в `PRODUCTIVITY`).

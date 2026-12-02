@@ -393,8 +393,8 @@
     "tg_stats_text": {
       "ru": "📊 <b>Статистика Cloud Shard Backup:</b>\n\n🧩 Разделено файлов: <b>{total_shards_created}</b>\n🔄 Восстановлено файлов: <b>{total_restores}</b>\n💾 Защищено данных: <b>{total_bytes_protected}</b>\n🧮 Алгоритм: <b>Shamir Secret Sharing GF(256)</b>",
       "en": "📊 <b>Cloud Shard Backup Statistics:</b>\n\n🧩 Files sharded: <b>{total_shards_created}</b>\n🔄 Restores completed: <b>{total_restores}</b>\n💾 Bytes protected: <b>{total_bytes_protected}</b>\n🧮 Algorithm: <b>Shamir Secret Sharing GF(256)</b>",
-      "tg": "📊 <b>Омори Cloud Shard Backup:</b>\n\n🧩 Файлҳои тақсимшуда: <b>{total_shards_created}</b>\n🔄 Барқароршуда: <b>{total_restores}</b>",
-      "uz": "📊 <b>Cloud Shard Backup Statistikasi:</b>\n\n🧩 Bo'lingan fayllar: <b>{total_shards_created}</b>\n🔄 Tiklangan fayllar: <b>{total_restores}</b>",
+      "tg": "📊 <b>Омори Cloud Shard Backup:</b>\n\n🧩 Файлҳои тақсимшуда: <b>{total_shards_created}</b>\n🔄 Барқароршуда: <b>{total_restores}</b>\n💾 Байтҳои ҳифзшуда: <b>{total_bytes_protected}</b>\n🧮 Алгоритм: <b>Shamir Secret Sharing GF(256)</b>",
+      "uz": "📊 <b>Cloud Shard Backup Statistikasi:</b>\n\n🧩 Bo'lingan fayllar: <b>{total_shards_created}</b>\n🔄 Tiklangan fayllar: <b>{total_restores}</b>\n💾 Himoyalangan baytlar: <b>{total_bytes_protected}</b>\n🧮 Algoritm: <b>Shamir Secret Sharing GF(256)</b>",
       "tr": "📊 <b>Cloud Shard Backup Statistics:</b>\n\n🧩 Files sharded: <b>{total_shards_created}</b>\n🔄 Restores completed: <b>{total_restores}</b>\n💾 Bytes protected: <b>{total_bytes_protected}</b>\n🧮 Algorithm: <b>Shamir Secret Sharing GF(256)</b>",
       "es": "📊 <b>Cloud Shard Backup Statistics:</b>\n\n🧩 Files sharded: <b>{total_shards_created}</b>\n🔄 Restores completed: <b>{total_restores}</b>\n💾 Bytes protected: <b>{total_bytes_protected}</b>\n🧮 Algorithm: <b>Shamir Secret Sharing GF(256)</b>",
       "de": "📊 <b>Cloud Shard Backup Statistics:</b>\n\n🧩 Files sharded: <b>{total_shards_created}</b>\n🔄 Restores completed: <b>{total_restores}</b>\n💾 Bytes protected: <b>{total_bytes_protected}</b>\n🧮 Algorithm: <b>Shamir Secret Sharing GF(256)</b>",
@@ -497,8 +497,8 @@
     "tg_shard_done": {
       "ru": "🧩 <b>Файл успешно разделен на {total_n} осколков!</b>\n\n• Порог восстановления: <b>любые {thresh_k} из {total_n}</b>\n• Размер оригинала: <b>{orig_bytes}</b> байт\n• Контрольная сумма SHA-256: <code>{sha256_hash}</code>\n\nАрхив со всеми осколками отправлен ниже 👇",
       "en": "🧩 <b>File successfully split into {total_n} shards!</b>\n\n• Threshold: <b>any {thresh_k} of {total_n}</b>\n• Original Size: <b>{orig_bytes}</b> bytes\n• SHA-256 Checksum: <code>{sha256_hash}</code>\n\nArchive with all shards attached below 👇",
-      "tg": "🧩 <b>Файл бомуваффақият ба {total_n} ҳисса тақсим шуд!</b>\n\nБарои барқароркунӣ ҳар гуна {thresh_k} ҳисса кофист.",
-      "uz": "🧩 <b>Fayl muvaffaqiyatli {total_n} bo'lakka ajratildi!</b>\n\nTiklash uchun ixtiyoriy {thresh_k} bo'lak yetarli.",
+      "tg": "🧩 <b>Файл бомуваффақият ба {total_n} ҳисса тақсим шуд!</b>\n\n• Ҳадди барқарорсозӣ: <b>ҳар гуна {thresh_k} аз {total_n}</b>\n• Ҳаҷми аслӣ: <b>{orig_bytes}</b> байт\n• SHA-256: <code>{sha256_hash}</code>\n\nБойгонии ҳамаи ҳиссаҳо дар зер 👇",
+      "uz": "🧩 <b>Fayl muvaffaqiyatli {total_n} bo'lakka ajratildi!</b>\n\n• Tiklash slivchagi: <b>ixtiyoriy {thresh_k} / {total_n}</b>\n• Asl hajmi: <b>{orig_bytes}</b> bayt\n• SHA-256: <code>{sha256_hash}</code>\n\nBarcha bo'laklar arxivi pastda 👇",
       "tr": "🧩 <b>File successfully split into {total_n} shards!</b>\n\n• Threshold: <b>any {thresh_k} of {total_n}</b>\n• Original Size: <b>{orig_bytes}</b> bytes\n• SHA-256 Checksum: <code>{sha256_hash}</code>\n\nArchive with all shards attached below 👇",
       "es": "🧩 <b>File successfully split into {total_n} shards!</b>\n\n• Threshold: <b>any {thresh_k} of {total_n}</b>\n• Original Size: <b>{orig_bytes}</b> bytes\n• SHA-256 Checksum: <code>{sha256_hash}</code>\n\nArchive with all shards attached below 👇",
       "de": "🧩 <b>File successfully split into {total_n} shards!</b>\n\n• Threshold: <b>any {thresh_k} of {total_n}</b>\n• Original Size: <b>{orig_bytes}</b> bytes\n• SHA-256 Checksum: <code>{sha256_hash}</code>\n\nArchive with all shards attached below 👇",
@@ -523,8 +523,8 @@
     "tg_restore_done": {
       "ru": "🎉 <b>Файл успешно восстановлен из осколков!</b>\n\n• Использовано осколков: <b>{shards_used}</b>\n• Размер восстановленного файла: <b>{file_bytes}</b> байт\n• Контрольная сумма SHA-256: <b>Совпадает ✅</b>\n\nВосстановленный оригинал отправлен ниже 👇",
       "en": "🎉 <b>File successfully reconstructed from shards!</b>\n\n• Shards Used: <b>{shards_used}</b>\n• Reconstructed Size: <b>{file_bytes}</b> bytes\n• SHA-256 Verification: <b>Matched ✅</b>\n\nRestored original file attached below 👇",
-      "tg": "🎉 <b>Файл бомуваффақият барқарор карда шуд!</b>",
-      "uz": "🎉 <b>Fayl muvaffaqiyatli tiklandi!</b>",
+      "tg": "🎉 <b>Файл бомуваффақият барқарор карда шуд!</b>\n\n• Ҳиссаҳои истифодашуда: <b>{shards_used}</b>\n• Ҳаҷми барқароршуда: <b>{file_bytes}</b> байт\n• Санҷиши SHA-256: <b>Мувофиқ ✅</b>\n\nФайли аслӣ дар зер 👇",
+      "uz": "🎉 <b>Fayl muvaffaqiyatli tiklandi!</b>\n\n• Ishlatilgan bo'laklar: <b>{shards_used}</b>\n• Tiklangan hajm: <b>{file_bytes}</b> bayt\n• SHA-256 tekshiruvi: <b>Mos keldi ✅</b>\n\nAsl fayl pastda 👇",
       "tr": "🎉 <b>File successfully reconstructed from shards!</b>\n\n• Shards Used: <b>{shards_used}</b>\n• Reconstructed Size: <b>{file_bytes}</b> bytes\n• SHA-256 Verification: <b>Matched ✅</b>\n\nRestored original file attached below 👇",
       "es": "🎉 <b>File successfully reconstructed from shards!</b>\n\n• Shards Used: <b>{shards_used}</b>\n• Reconstructed Size: <b>{file_bytes}</b> bytes\n• SHA-256 Verification: <b>Matched ✅</b>\n\nRestored original file attached below 👇",
       "de": "🎉 <b>File successfully reconstructed from shards!</b>\n\n• Shards Used: <b>{shards_used}</b>\n• Reconstructed Size: <b>{file_bytes}</b> bytes\n• SHA-256 Verification: <b>Matched ✅</b>\n\nRestored original file attached below 👇",
@@ -549,8 +549,8 @@
     "tg_restore_failed": {
       "ru": "❌ <b>Ошибка восстановления!</b>\n\nНедостаточно осколков (нужно минимум {thresh_k}), либо переданы поврежденные данные.",
       "en": "❌ <b>Reconstruction Failed!</b>\n\nNot enough shards provided (minimum {thresh_k} required) or data corrupted.",
-      "tg": "❌ <b>Хатогии барқарорсозӣ!</b> Шумораи ҳиссаҳо нокифоя аст.",
-      "uz": "❌ <b>Tiklash xatosi!</b> Bo'laklar soni yetarli emas.",
+      "tg": "❌ <b>Хатогии барқарорсозӣ!</b> Шумораи ҳиссаҳо нокифоя аст (ҳадди ақал {thresh_k} лозим) ё маълумот вайрон шудааст.",
+      "uz": "❌ <b>Tiklash xatosi!</b> Bo'laklar soni yetarli emas (kamida {thresh_k} ta kerak) yoki ma'lumotlar buzilgan.",
       "tr": "❌ <b>Reconstruction Failed!</b>\n\nNot enough shards provided (minimum {thresh_k} required) or data corrupted.",
       "es": "❌ <b>Reconstruction Failed!</b>\n\nNot enough shards provided (minimum {thresh_k} required) or data corrupted.",
       "de": "❌ <b>Reconstruction Failed!</b>\n\nNot enough shards provided (minimum {thresh_k} required) or data corrupted.",
