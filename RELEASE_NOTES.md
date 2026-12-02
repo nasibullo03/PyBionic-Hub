@@ -5,6 +5,8 @@
 ---
 
 ## [Unreleased]
+- **Спринт C (Этап C2) — Умный AST-пречек, обновлённый редактор кода и кликабельная консоль (`PythonPreFlightAstHelper`, `EditorNavigationAndLspHelper`, `ProjectIdeEnhancementsUi`, `CrashParser`, `MobileUiUxErgonomicsHelper`, `ProjectDetailScreen`):**
+  - Наивный подсчёт скобок в пречеке заменён на Python-лексер (строки/комментарии больше не дают ложных срабатываний на `print("Hi :)")`) и живую проверку синтаксиса/AST; добавлены вкладки открытых файлов, замена от курсора, построчный D-Pad `▲`/`▼`, номера строк при переносе текста, «Перейти к строке», живые автодополнения и линт, UI-диалог Корзины `.trash/*.bak`, Read-Only хвост для файлов > 2 МБ, кликабельные `File "...", line N` в логах консоли, исправленная история `stdin` и ReDoS-защищённый Regex-поиск в консоли.
 - **Спринт C (Этап C1) — Актуальный офлайн-БотХаб (30 ботов) и Мастер установки v2 (`BotHubModels`, `BotHubRepository`, `BotHubTokenChecker`, `BotHubScreen`, `BotHubInstallWizard`, `BotHubDialogs`, `catalog.json`):**
   - Все 30 актуальных шаблонов из `PyBionic-Hub` (26 ботов версии `v1.2.0` и 4 новых бота: `ai_assistant`, `reminder_planner`, `shop_orders`, `finance_budget`, включая `pybionic_core.py` и `pybionic_web.py`) встроены в офлайн-ресурсы приложения по умолчанию и полностью переведены на 24 языка в `catalog.json`.
   - Дедупликация с GitHub переведена на сравнение версий: 30 актуальных ботов работают офлайн без дублей и лишних загрузок, добавлены категории `ИИ и чат`, `Утилиты`, `Бизнес`, фильтр «Для старта», человекочитаемые подписи полей, валидация `required`, кнопка `@BotFather` и опциональная проверка токена `getMe`.
