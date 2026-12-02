@@ -38,7 +38,7 @@ Og‘ir Linux emulyatorlaridan (Termux, PRoot, UserLAnd) farqli o‘laroq, PyBio
 - 🔋 **24/7 uzluksiz xosting:** Protsessor WakeLock-ni ushlab turuvchi `Foreground Service`, batareya harorati nazorati va Android uyqu rejimidan himoya.
 - 🛡️ **Intellektual Watchdog:** Bot ishdan chiqqanda yoki telefon qayta yoqilganda avtomatik qayta ishga tushirish siyosati.
 - 🌐 **Web Dashboard (Kompyuterdan boshqarish):** Wi-Fi orqali kompyuter brauzerida botlarni boshqarish, kodni tahrirlash va jonli loglarni ko‘rish (PIN-kod himoyasi bilan).
-- 📦 **BotHub katalogi:** 26+ dan ortiq tayyor bot andozalari (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Skraperlar va AI-botlar).
+- 📦 **BotHub katalogi:** 30 ta tayyor bot andozalari (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Skraperlar va AI-botlar).
 - 🗄️ **O‘rnatilgan SQLite ko‘ruvchi:** Botlar ma'lumotlar bazasini xotira xatolarisiz to‘g‘ridan-to‘g‘ri ilova ichida ko‘rish.
 - 🔍 **Jonli telemetriya:** Mobil aloqa va Wi-Fi tezlik grafiklari, har bir botning trafik hisobi, RAM va CPU yuklamasi.
 - 🌍 **24 ta til qo‘llab-quvvatlanadi:** To‘liq tarjima va RTL interfeysi.

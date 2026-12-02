@@ -38,7 +38,7 @@ Ao contrário de emuladores Linux pesados (Termux, PRoot, UserLAnd), o PyBionic 
 - 🔋 **Hospedagem 24/7 Contínua:** Serviço em primeiro plano com CPU WakeLock, monitoramento de temperatura e prevenção de suspensão.
 - 🛡️ **Watchdog Inteligente:** Reinicialização automática de bots após falhas ou reinício do sistema.
 - 🌐 **Web Dashboard (Controle via PC):** Interface de navegador protegida por PIN para gerenciar bots e editar código por Wi-Fi.
-- 📦 **Catálogo BotHub:** Mais de 26 modelos prontos para uso (Aiogram 3, Telebot, FastAPI, Flask, Scrapers e bots de IA).
+- 📦 **Catálogo BotHub:** 30 modelos prontos para uso (Aiogram 3, Telebot, FastAPI, Flask, Scrapers e bots de IA).
 - 🗄️ **Visualizador SQLite Integrado:** Inspeção de bancos de dados diretamente no aplicativo sem risco de estouro de memória (OOM).
 - 🔍 **Telemetria em Tempo Real:** Gráficos de velocidade de rede e Wi-Fi, tráfego individual por bot, consumo de RAM e CPU.
 - 🌍 **24 Idiomas Suportados:** Interface totalmente traduzida, incluindo suporte a idiomas RTL.

@@ -5,6 +5,9 @@
 ---
 
 ## [Unreleased]
+- **Спринт D (Этап D1) — Версионированный канал справок (`docs/index.json`, `docs/channels/v2.2/docs.json`, `tools/sync_docs.py`, CI `check-bots.yml`, `README*`):**
+  - Развёрнута версионированная публикация базы знаний под трек приложения `v2.2.*` (`schemaVersion: 2`, `docsUpdatedAt: "2026-12-02"`): добавлены 24-языковые руководства по всем 30 ботам, Web Studio v2, Shell REPL, SQLite-редактору, виброотклику XOS, 31 топик `helpTopics` под все поля каталога, а также разделы `oemGuides`, `faq` и `legalNotice`.
+  - Добавлен скрипт `tools/sync_docs.py` (`--check` для GitHub Actions в `.github/workflows/check-bots.yml`), пересчитывающий SHA-256 и проверяющий все 24 локали в каналах `docs/channels/*/docs.json`; в `README.md` и локализованных `docs/i18n/README_*.md` актуализировано число шаблонов (30 ботов).
 - **Вибромотор (Infinix / OEM), полировка карточек Настроек и перенос «Обновлений приложения» (`HapticHelper`, `HapticEffectBuilder`, `HapticsSettingsSection`, `SettingsProfilePresetCard`, `SettingsBasicCards`, `SettingsGroupedContent`, `SettingsScreen`):**
   - Исправлена тишина вибромотора на Infinix XOS / Android 13+ при `TOUCH=OFF`: добавлен аппаратный канал `USAGE_HARDWARE_FEEDBACK`, нативные HAL-эффекты и ERM-длительность импульсов, настраиваемый тумблер `hapticHardwareChannelEnabled` на 24 языках и живая диагностика мотора с двумя кнопками тестирования (**«Тест клика»** / **«Тревога (2×)»**).
   - Карточка **«Пресеты профиля»** освобождена от тесных строк и `RadioButton` без обрезки заголовков, превью тем `NAVY` и `OLED` визуально разделены, блок **«Обновления приложения»** перенесён в низ Настроек перед **«О приложении»** (с верхним баннером при наличии релиза), а в заголовке **Секреты** (`SecretsHeaderWithBiometricBadge`), `CrashHistoryDialog` и `OnboardingWelcomeDialog` устранено вертикальное сжатие бейджа биометрии и статусных капсул.

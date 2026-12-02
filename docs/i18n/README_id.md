@@ -38,7 +38,7 @@ Tidak seperti emulator Linux yang berat (Termux, PRoot, UserLAnd), PyBionic diko
 - 🔋 **Hosting Non-Stop 24/7:** Layanan latar depan (Foreground Service) dengan CPU WakeLock, pemantau suhu baterai, dan pencegah tidur Android.
 - 🛡️ **Watchdog Pintar:** Pemulihan otomatis saat bot crash atau ponsel restart dengan kebijakan yang dapat disesuaikan.
 - 🌐 **Web Dashboard (Kontrol PC):** Kelola bot, pantau log langsung, dan edit kode dari browser komputer melalui Wi-Fi dengan PIN aman.
-- 📦 **Katalog BotHub:** Lebih dari 26 template bot siap pakai (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scraper, dan bot AI).
+- 📦 **Katalog BotHub:** 30 template bot siap pakai (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scraper, dan bot AI).
 - 🗄️ **Penjelajah SQLite Bawaan:** Pemeriksaan database langsung di dalam aplikasi dengan perlindungan kehabisan memori (Anti-OOM).
 - 🔍 **Telemetri Real-Time:** Grafik kecepatan seluler dan Wi-Fi, statistik penggunaan data per bot, serta metrik RAM dan CPU.
 - 🌍 **Mendukung 24 Bahasa:** Antarmuka multibahasa lengkap termasuk tata letak dari kanan ke kiri (RTL).

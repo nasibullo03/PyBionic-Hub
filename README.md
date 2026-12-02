@@ -39,7 +39,7 @@ Unlike heavy chroot or Linux emulators (Termux, PRoot, UserLAnd), PyBionic is co
 - 🔋 **24/7 Uninterrupted Hosting:** Industrial-grade foreground service with CPU WakeLock, battery temperature watchdog, and Doze Mode bypass.
 - 🛡️ **Intelligent Watchdog & Crash Recovery:** Configurable restart backoff policies (`Always`, `On Crash`, `Never`), auto-restart limits, and process-tree cleanup.
 - 🌐 **Remote Web Dashboard (PC Control):** Secure browser interface with PIN authentication to manage bots, view real-time logs, and edit code from your computer.
-- 📦 **BotHub Ecosystem:** 26+ built-in ready-to-run bot templates (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Web Scrapers, AI assistants).
+- 📦 **BotHub Ecosystem:** 30 built-in ready-to-run bot templates (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Web Scrapers, AI assistants).
 - 🗄️ **Integrated SQLite Browser:** Monolithic synchronous data viewer to inspect bot databases directly without exporting `.db` files.
 - 🔍 **Real-Time Telemetry:** Live cellular/Wi-Fi speed graphs, per-bot bandwidth breakdown, RAM/CPU metrics, and battery thermals.
 - 🌍 **24 Languages Supported:** Fully localized interface in 24 languages with RTL support.

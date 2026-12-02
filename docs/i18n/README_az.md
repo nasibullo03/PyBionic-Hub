@@ -38,7 +38,7 @@ Ağır Linux emulyatorlarından (Termux, PRoot, UserLAnd) fərqli olaraq, PyBion
 - 🔋 **24/7 Fasiləsiz hostinq:** CPU WakeLock saxlayan Foreground Service, batareya temperaturu nəzarəti və yuxu rejimindən mühafizə.
 - 🛡️ **Ağıllı Watchdog:** Xətalar baş verdikdə və ya telefon yenidən başladıqda botların avtomatik bərpası.
 - 🌐 **Web Dashboard (Kompüterdən idarəetmə):** Wi-Fi vasitəsilə kompüter brauzerində botların idarəsi, loqların izlənməsi və kod redaktəsi (PIN kod ilə).
-- 📦 **BotHub kataloqu:** 26-dan çox hazır bot şablonu (Aiogram 3, Telebot, FastAPI, Flask, Skraperlər və süni intellekt botları).
+- 📦 **BotHub kataloqu:** 30 hazır bot şablonu (Aiogram 3, Telebot, FastAPI, Flask, Skraperlər və süni intellekt botları).
 - 🗄️ **Daxili SQLite baxıcısı:** Botların verilənlər bazasını yaddaş daşması riski olmadan tətbiq daxilində nəzərdən keçirmək.
 - 🔍 **Canlı telemetriya:** Şəbəkə və Wi-Fi sürət qrafikləri, hər botun trafik xərci, RAM və CPU istifadəsi.
 - 🌍 **24 dil dəstəyi:** Sağdan sola (RTL) daxil olmaqla tam interfeys lokallaşdırılması.

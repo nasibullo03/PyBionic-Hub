@@ -38,7 +38,7 @@ A diferencia de los emuladores pesados de Linux (Termux, PRoot, UserLAnd), PyBio
 - 🔋 **Alojamiento continuo 24/7:** Servicio en primer plano con CPU WakeLock, monitoreo térmico de batería y evasión del modo de reposo de Android.
 - 🛡️ **Watchdog inteligente:** Reinicio automático de bots tras fallos o reinicio del dispositivo con políticas configurables.
 - 🌐 **Web Dashboard (Control desde PC):** Gestión de bots, logs en tiempo real y edición de código desde el navegador mediante Wi-Fi con PIN.
-- 📦 **Catálogo BotHub:** Más de 26 plantillas listas para usar (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scrapers y bots de IA).
+- 📦 **Catálogo BotHub:** 30 plantillas listas para usar (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scrapers y bots de IA).
 - 🗄️ **Visor SQLite integrado:** Inspección directa de bases de datos sin salir de la app y con protección contra falta de memoria (OOM).
 - 🔍 **Telemetría en tiempo real:** Gráficos de velocidad de red y Wi-Fi, consumo de ancho de banda por bot, uso de RAM y CPU.
 - 🌍 **24 idiomas disponibles:** Localización completa con soporte de derecha a izquierda (RTL).

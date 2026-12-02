@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02",
+  "channels": [
+    {
+      "channelId": "v2.2",
+      "minAppVersion": "2.2.0",
+      "maxAppVersion": "2.2.*",
+      "docsUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/docs/channels/v2.2/docs.json",
+      "sha256": "c60a2b0837a3cf5155d493919cc81187df75107bf673f71f9161b99574ddb3e8",
+      "docsUpdatedAt": "2026-12-02",
+      "docsRevision": 1
+    }
+  ]
+}

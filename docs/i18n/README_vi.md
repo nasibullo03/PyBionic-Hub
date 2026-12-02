@@ -38,7 +38,7 @@ Khác với các trình giả lập Linux nặng nề (Termux, PRoot, UserLAnd),
 - 🔋 **Máy chủ chạy liên tục 24/7:** Dịch vụ tiền cảnh (Foreground Service) duy trì CPU WakeLock, theo dõi nhiệt độ pin và ngăn chặn chế độ ngủ của Android.
 - 🛡️ **Watchdog thông minh:** Tự động khôi phục bot khi gặp sự cố hoặc khi điện thoại khởi động lại.
 - 🌐 **Web Dashboard (Điều khiển từ PC):** Quản lý bot, xem log trực tiếp và chỉnh sửa mã nguồn trên trình duyệt máy tính qua Wi-Fi với mã PIN an toàn.
-- 📦 **Kho mẫu BotHub:** Hơn 26 mẫu bot dựng sẵn (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Trình thu thập dữ liệu và bot AI).
+- 📦 **Kho mẫu BotHub:** 30 mẫu bot dựng sẵn (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Trình thu thập dữ liệu và bot AI).
 - 🗄️ **Trình duyệt SQLite tích hợp:** Xem trực tiếp cơ sở dữ liệu bên trong ứng dụng mà không lo lỗi tràn bộ nhớ (OOM).
 - 🔍 **Giám sát thời gian thực:** Biểu đồ tốc độ mạng di động và Wi-Fi, lưu lượng dữ liệu từng bot, mức tiêu thụ RAM và CPU.
 - 🌍 **Hỗ trợ 24 ngôn ngữ:** Giao diện được bản địa hóa hoàn toàn bao gồm cả các ngôn ngữ viết từ phải sang trái (RTL).

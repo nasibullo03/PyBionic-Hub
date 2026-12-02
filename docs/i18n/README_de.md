@@ -38,7 +38,7 @@ Im Gegensatz zu schweren Linux-Emulatoren (Termux, PRoot, UserLAnd) ist PyBionic
 - 🔋 **24/7 Unterbrechungsfreies Hosting:** Foreground Service mit CPU-WakeLock, Akkutemperatur-Überwachung und Android-Doze-Bypass.
 - 🛡️ **Intelligenter Watchdog:** Automatische Wiederherstellung bei Abstürzen oder Systemneustarts mit anpassbaren Richtlinien.
 - 🌐 **Web Dashboard (PC-Steuerung):** Sichere Browser-Oberfläche mit PIN-Authentifizierung zur Verwaltung von Bots und Live-Logs über WLAN.
-- 📦 **BotHub-Katalog:** Über 26 sofort einsatzbereite Bot-Vorlagen (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scraper und KI-Bots).
+- 📦 **BotHub-Katalog:** 30 sofort einsatzbereite Bot-Vorlagen (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scraper und KI-Bots).
 - 🗄️ **Integrierter SQLite-Browser:** Direkte Datenbankinspektion in der App mit Schutz vor Arbeitsspeicherüberlastung (OOM).
 - 🔍 **Echtzeit-Telemetrie:** Netzwerk- und WLAN-Geschwindigkeitsdiagramme, Bandbreite pro Bot, RAM- und CPU-Statistiken.
 - 🌍 **24 Sprachen unterstützt:** Vollständige Lokalisierung inklusive Unterstützung für RTL-Sprachen.

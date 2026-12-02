@@ -38,7 +38,7 @@ Ağır Linux emülatörlerinin (Termux, PRoot, UserLAnd) aksine PyBionic, doğru
 - 🔋 **7/24 Kesintisiz Barındırma:** CPU WakeLock tutan `Foreground Service`, pil sıcaklığı takibi ve Android uyku koruması.
 - 🛡️ **Akıllı Watchdog:** Çökme veya yeniden başlatmada botları otomatik olarak yeniden başlatan akıllı mekanizma.
 - 🌐 **Web Dashboard (PC Kontrolü):** Wi-Fi üzerinden bilgisayar tarayıcısından bot yönetimi, log takibi ve kod düzenleme (PIN korumalı).
-- 📦 **BotHub Kataloğu:** 26'dan fazla hazır bot şablonu (Aiogram 3, Telebot, FastAPI, Flask, Kazıyıcılar ve Yapay Zeka botları).
+- 📦 **BotHub Kataloğu:** 30 hazır bot şablonu (Aiogram 3, Telebot, FastAPI, Flask, Kazıyıcılar ve Yapay Zeka botları).
 - 🗄️ **Dahili SQLite Tarayıcı:** Bot veritabanlarını OOM bellek taşması riski olmadan doğrudan uygulama içinde inceleme.
 - 🔍 **Canlı Telemetri:** Hücresel ağ ve Wi-Fi hız grafikleri, bot başına bant genişliği, RAM ve CPU kullanımı.
 - 🌍 **24 Dil Desteği:** Sağdan sola (RTL) dahil olmak üzere eksiksiz arayüz yerelleştirmesi.

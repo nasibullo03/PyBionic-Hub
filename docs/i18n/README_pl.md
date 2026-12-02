@@ -38,7 +38,7 @@ W przeciwieństwie do ciężkich emulatorów Linuksa (Termux, PRoot, UserLAnd), 
 - 🔋 **Ciągły hosting 24/7:** Usługa pierwszoplanowa (Foreground Service) z blokadą procesora WakeLock, monitoringiem temperatury i ochroną przed uśpieniem.
 - 🛡️ **Inteligentny Watchdog:** Automatyczne wznawianie botów po awarii lub ponownym uruchomieniu telefonu.
 - 🌐 **Web Dashboard (Sterowanie z PC):** Zarządzanie botami, podgląd logów na żywo i edycja kodu w przeglądarce komputera przez Wi-Fi z autoryzacją PIN.
-- 📦 **Katalog BotHub:** Ponad 26 gotowych szablonów botów (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scrapery i boty AI).
+- 📦 **Katalog BotHub:** 30 gotowych szablonów botów (Aiogram 3, Telebot, FastAPI + Uvicorn, Flask, Scrapery i boty AI).
 - 🗄️ **Wbudowana przeglądarka SQLite:** Bezpieczny podgląd baz danych wewnątrz aplikacji z ochroną przed brakiem pamięci (OOM).
 - 🔍 **Telemetria w czasie rzeczywistym:** Wykresy prędkości sieci i Wi-Fi, pomiar transferu dla każdego bota, statystyki RAM i procesora.
 - 🌍 **Obsługa 24 języków:** Pełna lokalizacja interfejsu wraz ze wsparciem dla języków pisanych od prawej do lewej (RTL).
