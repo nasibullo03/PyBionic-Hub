@@ -1,6 +1,6 @@
 # 🇹🇭 ⚡ PyBionic Runner — สภาพแวดล้อมการรัน Python 3.14 บน Android ต่อเนื่องตลอด 24/7
 
-[![Release](https://img.shields.io/badge/Release-v2.3.0-00E5FF.svg?style=for-the-badge&logo=android&logoColor=black)](https://github.com/nasibullo03/PyBionic/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v2.3.0-00E5FF.svg?style=for-the-badge&logo=android&logoColor=black)](https://github.com/nasibullo03/PyBionic-Hub/releases/latest)
 [![Python](https://img.shields.io/badge/Python-3.14.10_Bionic-FFD700.svg?style=for-the-badge&logo=python&logoColor=black)](https://python.org)
 [![Platform](https://img.shields.io/badge/Platform-Android_8.0+-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://android.com)
 [![License](https://img.shields.io/badge/License-AGPL_v3-blue.svg?style=for-the-badge)](../../LICENSE)
@@ -17,7 +17,7 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/nasibullo03/PyBionic/releases/latest">
+  <a href="https://github.com/nasibullo03/PyBionic-Hub/releases/latest">
     <img src="https://img.shields.io/badge/🚀_ดาวน์โหลด_PYBIONIC_APK-v2.3.0-00E5FF?style=for-the-badge&logo=android&logoColor=black" alt="Download APK" height="50">
   </a>
 </p>
@@ -48,7 +48,7 @@
 
 ## 🚀 เริ่มต้นใช้งานด่วน
 
-1. **ดาวน์โหลด APK:** ดาวน์โหลดเวอร์ชันล่าสุดได้จาก [GitHub Releases](https://github.com/nasibullo03/PyBionic/releases/latest)
+1. **ดาวน์โหลด APK:** ดาวน์โหลดเวอร์ชันล่าสุดได้จาก [GitHub Releases](https://github.com/nasibullo03/PyBionic-Hub/releases/latest)
 2. **ติดตั้ง:** ติดตั้งไฟล์ `PyBionic-Runner-v2.3.0-arm64.apk` บนอุปกรณ์ Android 8.0+ (ARM64)
 3. **การอนุญาต:** อนุญาตการแจ้งเตือนและปิดการเพิ่มประสิทธิภาพแบตเตอรี่เพื่อให้ระบบทำงานได้ตลอด 24/7
 4. **เริ่มบอทแรก:** ไปที่แท็บ **BotHub** เลือกเทมเพลต ใส่โทเค็นของคุณ แล้วกด **▶ เริ่มทำงาน**
