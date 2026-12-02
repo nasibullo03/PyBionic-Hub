@@ -10,6 +10,15 @@
       "sha256": "0ac9602fe1fbadd6b263f771275124c5707116e2c283090daba7dd2ce2d18eec",
       "docsUpdatedAt": "2026-12-02",
       "docsRevision": 2
+    },
+    {
+      "channelId": "v2.3",
+      "minAppVersion": "2.3.0",
+      "maxAppVersion": "2.3.*",
+      "docsUrl": "https://raw.githubusercontent.com/nasibullo03/PyBionic-Hub/main/docs/channels/v2.3/docs.json",
+      "sha256": "0906ae6a6a15811ade853859a467becf253d0764c31efe25ee1d132e5c780ce2",
+      "docsUpdatedAt": "2026-12-02",
+      "docsRevision": 1
     }
   ]
 }

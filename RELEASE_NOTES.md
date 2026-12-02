@@ -5,6 +5,8 @@
 ---
 
 ## [Unreleased]
+
+## 🚀 Что нового в версии 2.3.0 (SemVer Minor Release — Web-Studio v2, Живой Shell, Редактируемый SQLite, Версионированная база знаний, 30 офлайн-ботов и Полировка UI/XOS)
 - **Аудит и исправление документации, лицензий и переводов BotHub (`README*`, `AI_SYSTEM_REFERENCE.md`, `BOTS_DEV.md`, `docs.json` rev 2, `catalog.json`, `locales.json`, `check_bots.py`, `sync_docs.py`, `sync_release_docs.py`):**
   - Согласованы лицензии в обоих репозиториях: все 23 локализованных `docs/i18n/README_*.md` в `PyBionic` приведены к `Proprietary` (включая заголовок `README_zh.md`), в `PyBionic-Hub` исправлена ссылка/бейдж корневого `README.md` под `GNU AGPLv3` (при проприетарном APK) и опечатка `(AAGPL-3.0)` -> `(AGPL-3.0)` в 21 языке; скрипт `sync_release_docs.py` переработан так, чтобы не затирать лицензию Hub.
   - Синхронизированы `RELEASE_NOTES.md` и `AI_SYSTEM_REFERENCE.md` (точные значения `RestartPolicy`: `ALWAYS_BACKOFF`/`ON_CRASH`/`NEVER`, Android Keystore, `WEB_PORT`, `PROJECT_DATA_DIR`), а в `PyBionic-Hub/docs/BOTS_DEV.md` актуализированы все 9 поддерживаемых категорий `BotHubCategory` и уточнено число веб-ботов (`26 из 30`).
